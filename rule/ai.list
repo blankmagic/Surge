@@ -36,22 +36,15 @@ DOMAIN,copilot.microsoft.com
 DOMAIN,sydney.bing.com
 DOMAIN-SUFFIX,githubcopilot.com
 
-# Google Gemini
-DOMAIN-SUFFIX,ai.google.dev
-DOMAIN-SUFFIX,aida.googleapis.com
-DOMAIN-SUFFIX,aistudio.google.com
-DOMAIN-SUFFIX,alkalicore-pa.clients6.google.com
-DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com
-DOMAIN-SUFFIX,bard.google.com
-DOMAIN-SUFFIX,deepmind.com
-DOMAIN-SUFFIX,deepmind.google
-DOMAIN-SUFFIX,geller-pa.googleapis.com
+# Google Gemini App
 DOMAIN-SUFFIX,gemini.google.com
-DOMAIN-SUFFIX,generativeai.google
-DOMAIN-SUFFIX,generativelanguage.googleapis.com
-DOMAIN-SUFFIX,makersuite.google.com
+DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+DOMAIN-SUFFIX,signaler-pa.googleapis.com
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
-DOMAIN-KEYWORD,bard
+DOMAIN-SUFFIX,geller-pa.googleapis.com
+DOMAIN-SUFFIX,waa-pa.clients6.google.com
+DOMAIN-SUFFIX,oauthaccountmanager.googleapis.com
+DOMAIN-SUFFIX,subscriptionsfirstparty-pa.googleapis.com
 DOMAIN-KEYWORD,gemini
 
 # Anthropic Claude
