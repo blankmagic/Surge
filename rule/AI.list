@@ -66,19 +66,17 @@ DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,perplexity.com
 DOMAIN-SUFFIX,pplx.ai
 
-# Meta AI
-DOMAIN,connect.facebook.net
-DOMAIN,meta-ohttp-config-prod.fastly-edge.com
-DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
-DOMAIN,production.museai.com
-DOMAIN-SUFFIX,atmeta.com
-DOMAIN-SUFFIX,facebook.com
-DOMAIN-SUFFIX,fbcdn.net
-DOMAIN-SUFFIX,llama.com
-DOMAIN-SUFFIX,llamameta.net
+# Muse App (Meta Muse)
+# Muse core domains
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-KEYWORD,muse
+
+# Meta / Facebook authentication & CDN dependencies
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,meta.com
-DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fbsbx.com
 
 # Copilot
 DOMAIN,api.msn.com
