@@ -66,17 +66,26 @@ DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,perplexity.com
 DOMAIN-SUFFIX,pplx.ai
 
-# Muse App (Meta Muse)
-# Muse core domains
+# Meta Muse
+# Muse 本体与登录
 DOMAIN-SUFFIX,muse.ai
-DOMAIN-KEYWORD,muse
-
-# Meta / Facebook authentication & CDN dependencies
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,meta.com
+
+# Meta 账号与接口
 DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,fb.com
+
+# 媒体与用户内容 CDN
 DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,cdninstagram.com
 DOMAIN-SUFFIX,fbsbx.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,ecto1usercontent.com
+
+# Muse 生成的应用/游戏
+DOMAIN-SUFFIX,meta-agents-apps.workers.dev
 
 # Copilot
 DOMAIN,api.msn.com
