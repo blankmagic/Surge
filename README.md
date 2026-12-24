@@ -11,9 +11,9 @@
 [![Last Commit](https://img.shields.io/github/last-commit/blankmagic/Surge?style=flat-square&logo=github)](https://github.com/blankmagic/Surge/commits/main)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey?style=flat-square)](http://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-📖 [使用文档](https://www.notion.so/maicoo/Surge-bf22101efe66497582ea937ddc750246) · 💬 [Telegram 频道](https://t.me/Surge_classroom)
+📖 [官方手册](https://manual.nssurge.com/) · 💬 [Telegram 频道](https://t.me/Surge_classroom)
 
-> ⚠️ **For personal use only.** 使用前请先阅读上方文档，配置中的订阅地址与密钥需替换为自己的。
+> ⚠️ **For personal use only.** 使用前请先阅读官方手册，配置中的订阅地址与密钥需替换为自己的。
 
 </div>
 
