@@ -13,7 +13,7 @@
 
 📖 [使用文档](https://www.notion.so/maicoo/Surge-bf22101efe66497582ea937ddc750246) · 💬 [Telegram 频道](https://t.me/Surge_classroom)
 
-> ⚠️ **For pure self-use.** 使用前请先阅读上方文档，配置中的订阅地址与密钥需替换为自己的。
+> ⚠️ **For personal use only.** 使用前请先阅读上方文档，配置中的订阅地址与密钥需替换为自己的。
 
 </div>
 
