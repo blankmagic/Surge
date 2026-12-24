@@ -49,9 +49,6 @@ DOMAIN-SUFFIX,zte.home
 # Epicgames
 DOMAIN-SUFFIX,ol.epicgames.com
 
-# Getui
-DOMAIN-SUFFIX,dizhensubao.getui.com
-
 # Google
 DOMAIN,dl.google.com
 DOMAIN-SUFFIX,googletraveladservices.com
@@ -68,18 +65,6 @@ DOMAIN,livew.l.qq.com
 DOMAIN,vd.l.qq.com
 
 # Strava
-
-# Umeng
-DOMAIN,errlog.umeng.com
-DOMAIN,msg.umeng.com
-DOMAIN,msg.umengcloud.com
-
-# Miui 小米
-DOMAIN,tracking.miui.com
-
-# General
-DOMAIN,app.adjust.com
-DOMAIN,bdtj.tagtic.cn
 
 # Hypixel Network
 DOMAIN,rewards.hypixel.net
