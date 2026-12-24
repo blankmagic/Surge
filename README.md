@@ -54,23 +54,7 @@ RULE-SET,https://blankmagic.github.io/Surge/rule/AI.list,AI
 
 ## 🔧 模块
 
-位于 [`module/`](module/) 目录，详见 [module/README.md](module/README.md)：
-
-| 模块 | 说明 |
-| --- | --- |
-| [GameMode.sgmodule](module/GameMode.sgmodule) | 游戏模式 |
-| [GithubPrivate.sgmodule](module/GithubPrivate.sgmodule) | GitHub 私有仓库 |
-| [Hide-VPN-Icon.sgmodule](module/Hide-VPN-Icon.sgmodule) | 隐藏 VPN 图标 |
-| [MITM All.sgmodule](module/MITM%20All.sgmodule) | MITM 全部域名 |
-| [Old-iPA-Downloader.sgmodule](module/Old-iPA-Downloader.sgmodule) | 旧版 IPA 下载 |
-| [Outbound Mode.sgmodule](module/Outbound%20Mode.sgmodule) | 出站模式 |
-| [WiFi-Assist.sgmodule](module/WiFi-Assist.sgmodule) | Wi-Fi 助理 |
-| [Wikiwand.sgmodule](module/Wikiwand.sgmodule) | Wikiwand 跳转 |
-| [compatibility-mode.sgmodule](module/compatibility-mode.sgmodule) | 兼容模式 |
-| [dns.sgmodule](module/dns.sgmodule) | DNS |
-| [historical price.sgmodule](module/historical%20price.sgmodule) | 历史价格 |
-
-`MapLocal/` 目录存放 Map Local 用的空白响应文件（`blank.gif`、`blank.txt`、`blank-array.json`、`blank-dict.json`）。
+模块位于 [`module/`](module/) 目录，详见 [module/README.md](module/README.md)。`MapLocal/` 目录存放 Map Local 用的空白响应文件（`blank.gif`、`blank.txt`、`blank-array.json`、`blank-dict.json`）。
 
 ## 📝 说明
 
