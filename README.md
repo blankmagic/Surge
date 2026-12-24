@@ -2,7 +2,7 @@
 
 # Surge <img src="https://raw.githubusercontent.com/blankmagic/blankmagic/main/IMG/github-hi.gif" width="28px" alt="hi">
 
-**个人自用的 Surge 配置、规则集与模块**
+**个人自用的 Surge 配置与规则集**
 
 *Surge is a networking toolbox for iOS and macOS.*
 
@@ -45,7 +45,7 @@ RULE-SET,https://blankmagic.github.io/Surge/rule/AI.list,AI
 | [Netflix.list](https://blankmagic.github.io/Surge/rule/Netflix.list) | Netflix |
 | [Telegram.list](https://blankmagic.github.io/Surge/rule/Telegram.list) | Telegram |
 | [Twitter.list](https://blankmagic.github.io/Surge/rule/Twitter.list) | Twitter / X |
-| [NRC.list](https://blankmagic.github.io/Surge/rule/NRC.list) | NRC |
+| [NRC.list](https://blankmagic.github.io/Surge/rule/NRC.list) | Nike Run Club |
 | [amemv.list](https://blankmagic.github.io/Surge/rule/amemv.list) | 抖音 |
 | [blocked.list](https://blankmagic.github.io/Surge/rule/blocked.list) | 被墙域名（走代理） |
 | [domestic.list](https://blankmagic.github.io/Surge/rule/domestic.list) | 国内域名（直连） |
@@ -61,7 +61,7 @@ RULE-SET,https://blankmagic.github.io/Surge/rule/AI.list,AI
 ### 关于 DNS
 
 - 若所用网络没有 DNS 劫持问题，配置为使用系统 DNS 并追加公共 DNS；若存在劫持问题，则仅使用公共 DNS。
-  > 如部分运营商劫持海外正常网站至反诈页面（据目前反馈它们没有抢答公共 DNS），可以在「DNS 设置」中选择「使用自定义 DNS 服务器」，或在文本配置中将 `dns-server =` 中的 `system` 移除。
+  > 如部分运营商劫持到反诈页面（据目前反馈它们没有抢答公共 DNS），可以在「DNS 设置」中选择「使用自定义 DNS 服务器」，或在文本配置中将 `dns-server =` 中的 `system` 移除。
 - 不建议使用海外 DNS（包括 119.28.28.28）：如 `1.1.1.1` 解析哔哩哔哩返回的是香港 CDN，此时再指定规则直连没有意义。
 - 非必要不建议使用 DoH。
   > 「必要」指的是如中国移动这种抢答公共 DNS 的运营商。
@@ -71,7 +71,7 @@ RULE-SET,https://blankmagic.github.io/Surge/rule/AI.list,AI
 <details>
 <summary>展开查看</summary>
 
-Surge documentation, along with technical details and guidelines.
+Official Surge documentation, technical details, and guidelines.
 
 - [Website](https://nssurge.com/)
 - [Manual](http://manual.nssurge.com/)
@@ -84,7 +84,7 @@ Surge documentation, along with technical details and guidelines.
 ## 🙏 特别感谢
 
 <details>
-<summary>The author list</summary>
+<summary>作者名单</summary>
 
 - [DivineEngine](https://github.com/DivineEngine/Profiles/tree/master/Surge)
 - [Peng-YM](https://github.com/Peng-YM/Sub-Store/tree/master/config)
