@@ -52,10 +52,6 @@ RULE-SET,https://blankmagic.github.io/Surge/rule/AI.list,AI
 | [lan.list](https://blankmagic.github.io/Surge/rule/lan.list) | 局域网 / 本地 |
 | [privacy.list](https://blankmagic.github.io/Surge/rule/privacy.list) | 隐私保护 / 遥测拦截 |
 
-## 🔧 模块
-
-模块位于 [`module/`](module/) 目录，详见 [module/README.md](module/README.md)。`MapLocal/` 目录存放 Map Local 用的空白响应文件（`blank.gif`、`blank.txt`、`blank-array.json`、`blank-dict.json`）。
-
 ## 📝 说明
 
 ### 关于 IPv6
