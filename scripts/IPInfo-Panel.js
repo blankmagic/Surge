@@ -1,3 +1,5 @@
+// 网络IP信息
+// 引用地址: https://blankmagic.github.io/Surge/scripts/IPInfo-Panel.js
 // 来源: https://raw.githubusercontent.com/zhiaon/Modules/refs/heads/main/surge_scripts/ipinfo-panel.js
 
 // ============================================================
