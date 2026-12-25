@@ -68,21 +68,7 @@ https://blankmagic.github.io/Surge/Profile.conf
 - **订阅地址**：将 `Sub-url` 组 `policy-path` 后的「订阅地址」换成你自己的机场订阅链接
 - **密钥**：将 `http-api` 与 `external-controller-access` 的 `STRONG_PASSWORD` 换成随机长密码
 
-### 3. 策略组说明
-
-| 策略组 | 用途 |
-|---|---|
-| Proxy | 默认代理出口，按地区选择（港/日/美/新/台/韩） |
-| Manual | 手动指定单个节点 |
-| AI | AI 服务（ChatGPT、Claude、Gemini 等），默认美国 |
-| Netflix | 流媒体，按解锁地区选择 |
-| Twitter / Telegram | 社交与通讯应用 |
-| Apple | Apple 服务，默认直连 |
-| CN | 国内流量，默认直连 |
-| AdBlock | 广告拦截，REJECT 拦截 / DIRECT 放行 |
-| Final | 兜底，未命中规则的流量，默认走代理 |
-
-### 4. 规则集引用
+### 3. 规则集引用
 
 `rule/` 目录下的规则集可单独引用到任意配置：
 
@@ -90,7 +76,7 @@ https://blankmagic.github.io/Surge/Profile.conf
 RULE-SET,https://blankmagic.github.io/Surge/rule/AI.list,AI
 ```
 
-### 5. 常见问题
+### 4. 常见问题
 
 - **某个国内 App 报错/无法登录**：多为银行、政务类 App 检测代理，可将其域名加入 `skip-proxy`
 - **AI 服务提示地区不支持**：检查 AI 策略组节点地区，并关闭 iCloud 私密中继
