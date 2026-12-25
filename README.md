@@ -4,10 +4,10 @@
 
 *Surge is a networking toolbox for iOS and macOS.*
 
-[![Stars](https://img.shields.io/github/stars/blankmagic/Surge?style=plastic&logo=github)](https://github.com/blankmagic/Surge/stargazers)
-[![Forks](https://img.shields.io/github/forks/blankmagic/Surge?style=plastic&logo=github)](https://github.com/blankmagic/Surge/network/members)
-[![Last Commit](https://img.shields.io/github/last-commit/blankmagic/Surge?style=plastic&logo=github)](https://github.com/blankmagic/Surge/commits/main)
-[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey?style=plastic)](http://creativecommons.org/licenses/by-nc-sa/4.0/)
+[![Stars](https://img.shields.io/github/stars/blankmagic/Surge)](https://github.com/blankmagic/Surge/stargazers)
+[![Forks](https://img.shields.io/github/forks/blankmagic/Surge)](https://github.com/blankmagic/Surge/network/members)
+[![Last Commit](https://img.shields.io/github/last-commit/blankmagic/Surge)](https://github.com/blankmagic/Surge/commits/main)
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey)](http://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 📖 [理解 Surge](https://manual.nssurge.com/book/understanding-surge/cn/) · 💬 [Telegram 频道](https://t.me/Surge_classroom)
 
