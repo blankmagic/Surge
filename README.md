@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=260&section=header&text=Surge&fontSize=90&animation=fadeIn&fontAlignY=38&desc=Personal%20Surge%20config%20%26%20rulesets&descAlignY=58&descAlign=62)
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=260&section=header&text=Surge&fontSize=90&animation=fadeIn&fontAlignY=38&desc=Personal%20Surge%20config%20and%20rulesets&descAlignY=58&descAlign=62)
 
 <div align="center" markdown="1">
 
