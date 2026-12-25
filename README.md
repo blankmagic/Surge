@@ -2,12 +2,12 @@
 
 <div align="center" markdown="1">
 
-*Surge is a networking toolbox for iOS and macOS.*
-
 [![Stars](https://img.shields.io/github/stars/blankmagic/Surge)](https://github.com/blankmagic/Surge/stargazers)
 [![Forks](https://img.shields.io/github/forks/blankmagic/Surge)](https://github.com/blankmagic/Surge/network/members)
 [![Last Commit](https://img.shields.io/github/last-commit/blankmagic/Surge)](https://github.com/blankmagic/Surge/commits/main)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey)](http://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+[配置文件](#-配置文件) · [规则集](#-规则集) · [官方资源](#-surge-官方资源) · [特别感谢](#-特别感谢)
 
 📖 [理解 Surge](https://manual.nssurge.com/book/understanding-surge/cn/) · 💬 [Telegram 频道](https://t.me/Surge_classroom)
 
@@ -26,6 +26,14 @@ https://blankmagic.github.io/Surge/Profile.conf
 ```
 
 配置包含地区智能组（香港 / 日本 / 美国 / 新加坡 / 台湾 / 韩国）、AI / Netflix / Twitter / Telegram / Apple 等应用分流组、广告拦截与国内直连规则。
+
+> ⚠️ **导入后必须替换**：将 `Sub-url` 组 `policy-path` 后的「订阅地址」换成你自己的机场订阅链接；将 `http-api` 与 `external-controller-access` 的 `STRONG_PASSWORD` 换成随机长密码。
+
+**常见问题**
+
+- **某个国内 App 报错/无法登录**：多为银行、政务类 App 检测代理，可将其域名加入 `skip-proxy`
+- **AI 服务提示地区不支持**：检查 AI 策略组节点地区，并关闭 iCloud 私密中继
+- **更新配置**：在 Surge 中对配置下拉刷新，或等待自动更新
 
 ## 🧩 规则集
 
@@ -51,51 +59,13 @@ RULE-SET,https://blankmagic.github.io/Surge/rule/AI.list,AI
 | [privacy.list](https://blankmagic.github.io/Surge/rule/privacy.list) | 隐私保护 / 遥测拦截 |
 
 
-## 🚀 使用说明
-
-### 1. 导入配置
-
-在 Surge 中进入「配置」→「从 URL 下载配置」，粘贴：
-
-```
-https://blankmagic.github.io/Surge/Profile.conf
-```
-
-### 2. 替换为自己的信息（必须）
-
-下载后编辑配置，替换以下两处，否则无法使用：
-
-- **订阅地址**：将 `Sub-url` 组 `policy-path` 后的「订阅地址」换成你自己的机场订阅链接
-- **密钥**：将 `http-api` 与 `external-controller-access` 的 `STRONG_PASSWORD` 换成随机长密码
-
-### 3. 规则集引用
-
-`rule/` 目录下的规则集可单独引用到任意配置：
-
-```
-RULE-SET,https://blankmagic.github.io/Surge/rule/AI.list,AI
-```
-
-### 4. 常见问题
-
-- **某个国内 App 报错/无法登录**：多为银行、政务类 App 检测代理，可将其域名加入 `skip-proxy`
-- **AI 服务提示地区不支持**：检查 AI 策略组节点地区，并关闭 iCloud 私密中继
-- **更新配置**：在 Surge 中对配置下拉刷新，或等待自动更新
-
 ## 🔗 Surge 官方资源
 
-<details>
-<summary>展开查看</summary>
-
-Official Surge documentation, technical details, and guidelines.
-
-- [Website](https://nssurge.com/)
-- [Manual](http://manual.nssurge.com/)
-- [Understanding Surge](https://manual.nssurge.com/book/understanding-surge/cn/)
-- [FAQ](https://nssurge.com/support)
-- [Community](https://community.nssurge.com/)
-
-</details>
+- [官方网站](https://nssurge.com/)
+- [官方手册](http://manual.nssurge.com/)
+- [理解 Surge](https://manual.nssurge.com/book/understanding-surge/cn/)
+- [常见问题](https://nssurge.com/support)
+- [官方社区](https://community.nssurge.com/)
 
 ## 🙏 特别感谢
 
@@ -121,3 +91,5 @@ Official Surge documentation, technical details, and guidelines.
 This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
 
 </div>
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer)
