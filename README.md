@@ -1,3 +1,5 @@
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=260&section=header&text=Surge&fontSize=90&animation=fadeIn&fontAlignY=38&desc=Rules%2C%20modules%2C%20scripts%20and%20configuration%20files&descAlignY=58&descAlign=62)
+
 <div align="center" markdown="1">
 
 # Surge <img src="https://raw.githubusercontent.com/blankmagic/blankmagic/main/IMG/github-hi.gif" width="28px" alt="hi">
@@ -13,7 +15,8 @@
 
 📖 [理解 Surge](https://manual.nssurge.com/book/understanding-surge/cn/) · 💬 [Telegram 频道](https://t.me/Surge_classroom)
 
-> ⚠️ **For personal use only.** 使用前请先阅读 Surge 官方中文指引，配置中的订阅地址与密钥需替换为自己的。
+> [!WARNING]
+> **For personal use only.** 使用前请先阅读 Surge 官方中文指引，配置中的订阅地址与密钥需替换为自己的。
 
 </div>
 
