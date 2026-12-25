@@ -1,10 +1,6 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=260&section=header&text=Surge&fontSize=90&animation=fadeIn&fontAlignY=38&desc=Rules%2C%20modules%2C%20scripts%20and%20configuration%20files&descAlignY=58&descAlign=62)
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=260&section=header&text=Surge&fontSize=90&animation=fadeIn&fontAlignY=38&desc=%E4%B8%AA%E4%BA%BA%E8%87%AA%E7%94%A8%E7%9A%84%20Surge%20%E9%85%8D%E7%BD%AE%E4%B8%8E%E8%A7%84%E5%88%99%E9%9B%86&descAlignY=58&descAlign=62)
 
 <div align="center" markdown="1">
-
-# Surge <img src="https://raw.githubusercontent.com/blankmagic/blankmagic/main/IMG/github-hi.gif" width="28px" alt="hi">
-
-**个人自用的 Surge 配置与规则集**
 
 *Surge is a networking toolbox for iOS and macOS.*
 
