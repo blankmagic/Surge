@@ -50,19 +50,6 @@ RULE-SET,https://blankmagic.github.io/Surge/rule/AI.list,AI
 | [lan.list](https://blankmagic.github.io/Surge/rule/lan.list) | 局域网 / 本地 |
 | [privacy.list](https://blankmagic.github.io/Surge/rule/privacy.list) | 隐私保护 / 遥测拦截 |
 
-## 📝 说明
-
-### 关于 IPv6
-
-默认不开启 IPv6。如需开启，可在「更多设置」中打开「IPv6 支持」，或在文本配置中将 `ipv6 = false` 改为 `ipv6 = true`。
-
-### 关于 DNS
-
-- 配置默认使用公共 DNS（223.5.5.5、223.6.6.6、119.29.29.29）并开启加密 DNS（DoH），传统 DNS 仅用于连通性测试与解析 DoH 主机名。
-  > 如部分运营商劫持到反诈页面（据目前反馈它们没有抢答公共 DNS），可以在「DNS 设置」中选择「使用自定义 DNS 服务器」；若所用网络没有 DNS 劫持问题，也可在文本配置的 `dns-server =` 中加入 `system` 使用系统 DNS。
-- 不建议使用海外 DNS（包括 119.28.28.28）：如 `1.1.1.1` 解析哔哩哔哩返回的是香港 CDN，此时再指定规则直连没有意义。
-- 非必要不建议使用 DoH。
-  > 「必要」指的是如中国移动这种抢答公共 DNS 的运营商。
 
 ## 🔗 Surge 官方资源
 
