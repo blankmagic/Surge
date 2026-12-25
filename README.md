@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center" markdown="1">
 
 # Surge <img src="https://raw.githubusercontent.com/blankmagic/blankmagic/main/IMG/github-hi.gif" width="28px" alt="hi">
 
@@ -98,7 +98,7 @@ Official Surge documentation, technical details, and guidelines.
 
 ---
 
-<div align="center">
+<div align="center" markdown="1">
 
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/80x15.png" /></a>
 
