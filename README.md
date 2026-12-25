@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=260&section=header&text=Surge&fontSize=90&animation=fadeIn&fontAlignY=38&desc=%E4%B8%AA%E4%BA%BA%E8%87%AA%E7%94%A8%E7%9A%84%20Surge%20%E9%85%8D%E7%BD%AE%E4%B8%8E%E8%A7%84%E5%88%99%E9%9B%86&descAlignY=58&descAlign=62)
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=260&section=header&text=Surge&fontSize=90&fontFamily=Brush%20Script%20MT&animation=fadeIn&fontAlignY=38&desc=%E4%B8%AA%E4%BA%BA%E8%87%AA%E7%94%A8%E7%9A%84%20Surge%20%E9%85%8D%E7%BD%AE%E4%B8%8E%E8%A7%84%E5%88%99%E9%9B%86&descAlignY=58&descAlign=62)
 
 <div align="center" markdown="1">
 
@@ -11,8 +11,7 @@
 
 📖 [理解 Surge](https://manual.nssurge.com/book/understanding-surge/cn/) · 💬 [Telegram 频道](https://t.me/Surge_classroom)
 
-> [!WARNING]
-> **For personal use only.** 使用前请先阅读 Surge 官方中文指引，配置中的订阅地址与密钥需替换为自己的。
+> ⚠️ **For personal use only.** 使用前请先阅读 Surge 官方中文指引，配置中的订阅地址与密钥需替换为自己的。
 
 </div>
 
