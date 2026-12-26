@@ -321,9 +321,7 @@ DOMAIN-SUFFIX,lastpass.com
 
 # Gaming & Entertainment
 DOMAIN-SUFFIX,steamcommunity.com
-DOMAIN-SUFFIX,steampowered.com
 DOMAIN-SUFFIX,steamstatic.com
-DOMAIN-SUFFIX,epicgames.com
 DOMAIN-SUFFIX,ea.com
 DOMAIN-SUFFIX,ubisoft.com
 DOMAIN-SUFFIX,riotgames.com
@@ -337,7 +335,6 @@ DOMAIN-SUFFIX,roblox.com
 DOMAIN-SUFFIX,rbxcdn.com
 DOMAIN-SUFFIX,pokemon.com
 DOMAIN-SUFFIX,nintendo.com
-DOMAIN-SUFFIX,playstation.com
 DOMAIN-SUFFIX,xbox.com
 
 # Adult & NSFW Sites

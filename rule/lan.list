@@ -22,7 +22,6 @@ IP-CIDR,224.0.0.0/4,no-resolve
 # Local & Private IPv6 CIDR
 IP-CIDR6,::1/128,no-resolve
 IP-CIDR6,fc00::/7,no-resolve
-IP-CIDR6,fd00::/8,no-resolve
 IP-CIDR6,fe80::/10,no-resolve
 
 # Router Management Domains
@@ -34,7 +33,6 @@ DOMAIN-SUFFIX,hiwifi.com
 DOMAIN-SUFFIX,leike.cc
 DOMAIN-SUFFIX,miwifi.com
 DOMAIN-SUFFIX,my.router
-DOMAIN-SUFFIX,p.to
 DOMAIN-SUFFIX,peiluyou.com
 DOMAIN-SUFFIX,phicomm.me
 DOMAIN-SUFFIX,router.ctc
@@ -48,10 +46,6 @@ DOMAIN-SUFFIX,zte.home
 # Epicgames
 DOMAIN-SUFFIX,ol.epicgames.com
 
-# Google
-DOMAIN,dl.google.com
-DOMAIN-SUFFIX,googletraveladservices.com
-
 # Mozilla
 DOMAIN-SUFFIX,tracking-protection.cdn.mozilla.net
 
@@ -63,8 +57,6 @@ DOMAIN,fairplay.l.qq.com
 DOMAIN,livew.l.qq.com
 DOMAIN,vd.l.qq.com
 
-# Strava
-
 # Hypixel Network
 DOMAIN,rewards.hypixel.net
 
@@ -72,17 +64,17 @@ DOMAIN,rewards.hypixel.net
 DOMAIN-SUFFIX,koodomobile.com
 DOMAIN-SUFFIX,koodomobile.ca
 
-# 群晖ddns
+# 群晖 DDNS
 DOMAIN-SUFFIX,synology.me
-DOMAIN-SUFFIX,DiskStation.me
+DOMAIN-SUFFIX,diskstation.me
 DOMAIN-SUFFIX,i234.me
-DOMAIN-SUFFIX,myDS.me
-DOMAIN-SUFFIX,DSCloud.biz
-DOMAIN-SUFFIX,DSCloud.me
-DOMAIN-SUFFIX,DSCloud.mobi
-DOMAIN-SUFFIX,DSmyNAS.com
-DOMAIN-SUFFIX,DSmyNAS.net
-DOMAIN-SUFFIX,DSmyNAS.org
-DOMAIN-SUFFIX,FamilyDS.com
-DOMAIN-SUFFIX,FamilyDS.net
-DOMAIN-SUFFIX,FamilyDS.org
+DOMAIN-SUFFIX,myds.me
+DOMAIN-SUFFIX,dscloud.biz
+DOMAIN-SUFFIX,dscloud.me
+DOMAIN-SUFFIX,dscloud.mobi
+DOMAIN-SUFFIX,dsmynas.com
+DOMAIN-SUFFIX,dsmynas.net
+DOMAIN-SUFFIX,dsmynas.org
+DOMAIN-SUFFIX,familyds.com
+DOMAIN-SUFFIX,familyds.net
+DOMAIN-SUFFIX,familyds.org

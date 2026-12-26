@@ -2,6 +2,11 @@
 # Usage: RULE-SET,https://blankmagic.github.io/Surge/rule/Apple.list,DIRECT
 
 # Apple Domains & Keywords
+# 核心域名（Apple / iCloud / 静态资源 / CloudKit），确保 Apple 流量命中本表走 Apple 组
+DOMAIN-SUFFIX,apple.com
+DOMAIN-SUFFIX,icloud.com
+DOMAIN-SUFFIX,mzstatic.com
+DOMAIN-SUFFIX,apple-cloudkit.com
 DOMAIN,buy.itunes.apple.com
 DOMAIN-SUFFIX,apple-support.akadns.net
 DOMAIN-SUFFIX,apple.com.akadns.net

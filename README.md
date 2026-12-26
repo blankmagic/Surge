@@ -45,12 +45,12 @@ RULE-SET,https://blankmagic.github.io/Surge/rule/AI.list,AI
 | --- | --- |
 | [AI.list](https://blankmagic.github.io/Surge/rule/AI.list) | OpenAI、Claude、Gemini、Grok、Muse / Meta AI 等 AI 服务 |
 | [Apple.list](https://blankmagic.github.io/Surge/rule/Apple.list) | Apple 相关域名 |
-| [Apple_Intelligence.list](https://blankmagic.github.io/Surge/rule/Apple_Intelligence.list) | Apple Intelligence |
+| [Apple_Intelligence.list](https://blankmagic.github.io/Surge/rule/Apple_Intelligence.list) | Apple Intelligence（未被 Profile 引用，需自行添加） |
 | [Netflix.list](https://blankmagic.github.io/Surge/rule/Netflix.list) | Netflix |
 | [Telegram.list](https://blankmagic.github.io/Surge/rule/Telegram.list) | Telegram |
 | [Twitter.list](https://blankmagic.github.io/Surge/rule/Twitter.list) | Twitter / X |
-| [NRC.list](https://blankmagic.github.io/Surge/rule/NRC.list) | Nike Run Club |
-| [amemv.list](https://blankmagic.github.io/Surge/rule/amemv.list) | 抖音 |
+| [NRC.list](https://blankmagic.github.io/Surge/rule/NRC.list) | Nike Run Club（未被 Profile 引用，需自行添加） |
+| [amemv.list](https://blankmagic.github.io/Surge/rule/amemv.list) | 抖音（未被 Profile 引用，需自行添加） |
 | [blocked.list](https://blankmagic.github.io/Surge/rule/blocked.list) | 被墙域名（走代理） |
 | [domestic.list](https://blankmagic.github.io/Surge/rule/domestic.list) | 国内域名（直连） |
 | [lan.list](https://blankmagic.github.io/Surge/rule/lan.list) | 局域网 / 本地 |

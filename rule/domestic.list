@@ -1,5 +1,5 @@
-# Domestic Direct Domains Rule-Set for Surge (RULE-SET / DOMAIN-SET Compatible)
-# Usage: RULE-SET,https://blankmagic.github.io/Surge/rule/domestic.list,DIRECT
+# Domestic Direct Domains Rule-Set for Surge
+# Usage: RULE-SET,https://blankmagic.github.io/Surge/rule/domestic.list,CN
 
 # China Top-Level Domains
 DOMAIN-SUFFIX,cn
@@ -9,12 +9,9 @@ DOMAIN-SUFFIX,xn--io0a7i
 
 # Domain Keywords
 DOMAIN-KEYWORD,360buy
-DOMAIN-KEYWORD,alicdn
 DOMAIN-KEYWORD,alimama
-DOMAIN-KEYWORD,alipay
 DOMAIN-KEYWORD,appzapp
 DOMAIN-KEYWORD,baidupcs
-DOMAIN-KEYWORD,bilibili
 DOMAIN-KEYWORD,ccgslb
 DOMAIN-KEYWORD,chinacache
 DOMAIN-KEYWORD,duobao
@@ -22,7 +19,6 @@ DOMAIN-KEYWORD,jdpay
 DOMAIN-KEYWORD,moke
 DOMAIN-KEYWORD,qhimg
 DOMAIN-KEYWORD,vpimg
-DOMAIN-KEYWORD,xiami
 DOMAIN-KEYWORD,xiaomi
 
 # Alibaba & Taobao
@@ -59,7 +55,6 @@ DOMAIN-SUFFIX,soku.com
 DOMAIN-SUFFIX,taobao.com
 DOMAIN-SUFFIX,taobaocdn.com
 DOMAIN-SUFFIX,tbcache.com
-DOMAIN-SUFFIX,tbcdn.cn
 DOMAIN-SUFFIX,tbcdn.com
 DOMAIN-SUFFIX,tmall.com
 DOMAIN-SUFFIX,tmall.hk
@@ -111,7 +106,6 @@ DOMAIN-SUFFIX,douyincdn.com
 DOMAIN-SUFFIX,douyinpic.com
 DOMAIN-SUFFIX,douyinstatic.com
 DOMAIN-SUFFIX,douyinvod.com
-DOMAIN-SUFFIX,feelgood.cn
 DOMAIN-SUFFIX,feiliao.com
 DOMAIN-SUFFIX,gifshow.com
 DOMAIN-SUFFIX,huoshan.com
@@ -160,8 +154,6 @@ DOMAIN-SUFFIX,acgvideo.com
 DOMAIN-SUFFIX,acfun.tv
 DOMAIN-SUFFIX,aixifan.com
 DOMAIN-SUFFIX,b23.tv
-DOMAIN-SUFFIX,bigfun.cn
-DOMAIN-SUFFIX,bigfunapp.cn
 DOMAIN-SUFFIX,biliapi.com
 DOMAIN-SUFFIX,biliapi.net
 DOMAIN-SUFFIX,bilibili.co
@@ -169,7 +161,6 @@ DOMAIN-SUFFIX,bilibili.com
 DOMAIN-SUFFIX,biliintl.co
 DOMAIN-SUFFIX,biligame.com
 DOMAIN-SUFFIX,biligame.net
-DOMAIN-SUFFIX,bilivideo.cn
 DOMAIN-SUFFIX,bilivideo.com
 DOMAIN-SUFFIX,hdslb.com
 DOMAIN-SUFFIX,im9.com
@@ -250,26 +241,19 @@ DOMAIN-SUFFIX,meizu.com
 DOMAIN-SUFFIX,vivo.com
 
 # Telecom & One-Key Login
-DOMAIN,auth.wosms.cn
 DOMAIN,config.cmpassport.com
 DOMAIN,enrichgw.10010.com
-DOMAIN,hmrz.wo.cn
-DOMAIN,id.mail.wo.cn
 DOMAIN,log.cmpassport.com
 DOMAIN,log1.cmpassport.com
-DOMAIN,mdn.open.wo.cn
 DOMAIN,nishub1.10010.com
-DOMAIN,opencloud.wostore.cn
 DOMAIN,ye.dun.163yun.com
 DOMAIN-SUFFIX,10010.com
 DOMAIN-SUFFIX,21cn.com
-DOMAIN-SUFFIX,auth.wo.cn
 DOMAIN-SUFFIX,cmpassport.com
 DOMAIN-SUFFIX,id6.me
 DOMAIN-SUFFIX,migucloud.com
 DOMAIN-SUFFIX,miguvideo.com
 DOMAIN-SUFFIX,mob.com
-DOMAIN-SUFFIX,open.e.189.cn
 
 # Meituan & DiDi
 DOMAIN-SUFFIX,dianping.com
@@ -292,7 +276,6 @@ DOMAIN-SUFFIX,cctvpic.com
 DOMAIN-SUFFIX,cibntv.net
 DOMAIN-SUFFIX,douyu.com
 DOMAIN-SUFFIX,douyu.tv
-DOMAIN-SUFFIX,douyucdn.cn
 DOMAIN-SUFFIX,douyuscdn.com
 DOMAIN-SUFFIX,douyutv.com
 DOMAIN-SUFFIX,edgesrv.com
@@ -356,12 +339,8 @@ DOMAIN-SUFFIX,yyets.com
 DOMAIN-SUFFIX,go2map.com
 DOMAIN-SUFFIX,leju.com
 DOMAIN-SUFFIX,miaopai.com
-DOMAIN-SUFFIX,sina.cn
 DOMAIN-SUFFIX,sina.com
-DOMAIN-SUFFIX,sina.com.cn
-DOMAIN-SUFFIX,sinaapp.cn
 DOMAIN-SUFFIX,sinaapp.com
-DOMAIN-SUFFIX,sinaimg.cn
 DOMAIN-SUFFIX,sinaimg.com
 DOMAIN-SUFFIX,sogo.com
 DOMAIN-SUFFIX,sogou.com
@@ -373,9 +352,7 @@ DOMAIN-SUFFIX,sohuno.com
 DOMAIN-SUFFIX,sohurdc.com
 DOMAIN-SUFFIX,v-56.com
 DOMAIN-SUFFIX,weico.cc
-DOMAIN-SUFFIX,weibo.cn
 DOMAIN-SUFFIX,weibo.com
-DOMAIN-SUFFIX,weibocdn.cn
 DOMAIN-SUFFIX,weibocdn.com
 DOMAIN-SUFFIX,xiaoka.tv
 
@@ -474,10 +451,8 @@ DOMAIN-SUFFIX,steamchina.com
 DOMAIN-SUFFIX,steamcontent.com
 DOMAIN-SUFFIX,steamusercontent.com
 DOMAIN-SUFFIX,unrealengine.com
-DOMAIN,csgo.wmsj.cn
 DOMAIN,dl.steam.clngaa.com
 DOMAIN,dl.steam.ksyna.com
-DOMAIN,dota2.wmsj.cn
 DOMAIN,st.dl.bscstorage.net
 DOMAIN,st.dl.eccdnx.com
 DOMAIN,st.dl.pinyuncloud.com
@@ -514,13 +489,11 @@ DOMAIN-SUFFIX,upyun.com
 DOMAIN-SUFFIX,uxengine.net
 DOMAIN-SUFFIX,videocc.net
 DOMAIN-SUFFIX,wscdns.com
-DOMAIN-SUFFIX,xip.io
 DOMAIN-SUFFIX,xslb.net
 DOMAIN-SUFFIX,ys168.com
 
 # DNS & IP Services
 DOMAIN-SUFFIX,dns.alidns.com
-DOMAIN-SUFFIX,doh.360.cn
 DOMAIN-SUFFIX,doh.pub
 DOMAIN-SUFFIX,ipip.net
 IP-CIDR,1.12.12.12/32,no-resolve
@@ -528,8 +501,7 @@ IP-CIDR,1.12.12.12/32,no-resolve
 # TeamViewer & Remote Tools
 DOMAIN-SUFFIX,teamviewer.com
 IP-CIDR,139.220.243.27/32,no-resolve
-IP-CIDR,172.16.102.56/32,no-resolve
-IP-CIDR,185.188.32.1/28,no-resolve
+IP-CIDR,185.188.32.0/28,no-resolve
 IP-CIDR,221.226.128.146/32,no-resolve
 IP-CIDR6,2a0b:b580::/48,no-resolve
 IP-CIDR6,2a0b:b581::/48,no-resolve
@@ -603,7 +575,6 @@ DOMAIN-SUFFIX,mubu.com
 DOMAIN-SUFFIX,myunlu.com
 DOMAIN-SUFFIX,nruan.com
 DOMAIN-SUFFIX,onlinedown.net
-DOMAIN-SUFFIX,oracle.com
 DOMAIN-SUFFIX,qianqian.com
 DOMAIN-SUFFIX,qidian.com
 DOMAIN-SUFFIX,qin.io
@@ -614,7 +585,6 @@ DOMAIN-SUFFIX,shumilou.net
 DOMAIN-SUFFIX,simplecd.me
 DOMAIN-SUFFIX,snwx.com
 DOMAIN-SUFFIX,soufunimg.com
-DOMAIN-SUFFIX,startssl.com
 DOMAIN-SUFFIX,th-sjy.com
 DOMAIN-SUFFIX,tianqi.com
 DOMAIN-SUFFIX,tianqistatic.com
@@ -623,9 +593,7 @@ DOMAIN-SUFFIX,tianyaui.com
 DOMAIN-SUFFIX,tietuku.com
 DOMAIN-SUFFIX,tiexue.net
 DOMAIN-SUFFIX,ttmeiju.com
-DOMAIN-SUFFIX,uxengine.net
 DOMAIN-SUFFIX,wandoujia.com
-DOMAIN-SUFFIX,weather.com
 DOMAIN-SUFFIX,weiphone.com
 DOMAIN-SUFFIX,weiphone.net
 DOMAIN-SUFFIX,xdrig.com
@@ -677,8 +645,6 @@ DOMAIN-SUFFIX,msftconnecttest.com
 DOMAIN-SUFFIX,msftncsi.com
 DOMAIN-SUFFIX,pdfwifi.com
 DOMAIN-SUFFIX,qupu123.com
-DOMAIN-SUFFIX,snapdrop.net
-DOMAIN-SUFFIX,tebex.io
 DOMAIN-SUFFIX,zhenguanyu.biz
 DOMAIN-SUFFIX,zhenguanyu.com
 DOMAIN,i.dell.com
