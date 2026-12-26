@@ -25,7 +25,7 @@ https://blankmagic.github.io/Surge/Profile.conf
 
 配置包含地区智能组（香港 / 日本 / 美国 / 新加坡 / 台湾 / 韩国）、AI / Netflix / Twitter / Telegram / Apple 等应用分流组、广告拦截与国内直连规则。
 
-> ⚠️ **导入后必须替换**：将 `Sub-url` 组 `policy-path` 后的「订阅地址」换成你自己的机场订阅链接；将 `http-api` 与 `external-controller-access` 的 `STRONG_PASSWORD` 换成随机长密码。
+> ⚠️ **使用前替换两处占位符**：将 `Sub-url` 组 `policy-path` 后的「订阅地址」换成你自己的机场订阅链接；将 `http-api` 与 `external-controller-access` 的 `STRONG_PASSWORD` 换成随机长密码。
 
 **常见问题**
 
