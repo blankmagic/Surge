@@ -1,8 +1,7 @@
-# Privacy & Telemetry Block Rule-Set for Surge
-# Usage: RULE-SET,https://blankmagic.github.io/Surge/rule/privacy.list,AdBlock
+# Privacy & Telemetry Block
+# RULE-SET,https://blankmagic.github.io/Surge/rule/privacy.list,AdBlock
 
 # Telemetry & Log Keywords
-# 关键词匹配任意位置，范围较宽；保留以覆盖各 App 的日志/统计子域，如误伤正常接口可逐条收窄
 DOMAIN-KEYWORD,analytics.
 DOMAIN-KEYWORD,app-analytics
 DOMAIN-KEYWORD,app-log.
