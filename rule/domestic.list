@@ -3,8 +3,8 @@
 
 # China Top-Level Domains
 DOMAIN-SUFFIX,cn
-DOMAIN-SUFFIX,xn--fiqs8s
 DOMAIN-SUFFIX,xn--55qx5d
+DOMAIN-SUFFIX,xn--fiqs8s
 DOMAIN-SUFFIX,xn--io0a7i
 
 # Domain Keywords
@@ -25,8 +25,8 @@ DOMAIN-KEYWORD,xiaomi
 DOMAIN-SUFFIX,1688.com
 DOMAIN-SUFFIX,aliapp.org
 DOMAIN-SUFFIX,alibaba.com
-DOMAIN-SUFFIX,alibabacloud.com
 DOMAIN-SUFFIX,alibabachengdun.com
+DOMAIN-SUFFIX,alibabacloud.com
 DOMAIN-SUFFIX,alibabausercontent.com
 DOMAIN-SUFFIX,alicdn.com
 DOMAIN-SUFFIX,alicloudccp.com
@@ -148,19 +148,26 @@ DOMAIN-SUFFIX,hao123img.com
 DOMAIN-SUFFIX,jomodns.com
 DOMAIN-SUFFIX,yunjiasu-cdn.net
 
+# China AI
+DOMAIN-SUFFIX,bigmodel.cn
+DOMAIN-SUFFIX,deepseek.com
+DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,kimi.com
+DOMAIN-SUFFIX,moonshot.cn
+
 # Bilibili & AcFun
+DOMAIN-SUFFIX,acfun.tv
 DOMAIN-SUFFIX,acg.tv
 DOMAIN-SUFFIX,acgvideo.com
-DOMAIN-SUFFIX,acfun.tv
 DOMAIN-SUFFIX,aixifan.com
 DOMAIN-SUFFIX,b23.tv
 DOMAIN-SUFFIX,biliapi.com
 DOMAIN-SUFFIX,biliapi.net
 DOMAIN-SUFFIX,bilibili.co
 DOMAIN-SUFFIX,bilibili.com
-DOMAIN-SUFFIX,biliintl.co
 DOMAIN-SUFFIX,biligame.com
 DOMAIN-SUFFIX,biligame.net
+DOMAIN-SUFFIX,biliintl.co
 DOMAIN-SUFFIX,bilivideo.com
 DOMAIN-SUFFIX,hdslb.com
 DOMAIN-SUFFIX,im9.com
@@ -221,8 +228,8 @@ DOMAIN-SUFFIX,vmall.com
 DOMAIN-SUFFIX,vmallres.com
 
 # Oppo, OnePlus & Realme
-DOMAIN-SUFFIX,allawno.com
 DOMAIN-SUFFIX,allawnfs.com
+DOMAIN-SUFFIX,allawno.com
 DOMAIN-SUFFIX,allawntech.com
 DOMAIN-SUFFIX,coloros.com
 DOMAIN-SUFFIX,heytap.com
@@ -239,6 +246,14 @@ DOMAIN-SUFFIX,realme.com
 # Vivo & Meizu
 DOMAIN-SUFFIX,meizu.com
 DOMAIN-SUFFIX,vivo.com
+
+# Home Appliances
+DOMAIN-SUFFIX,gree.com
+DOMAIN-SUFFIX,haier.com
+DOMAIN-SUFFIX,hisense.com
+DOMAIN-SUFFIX,lenovo.com
+DOMAIN-SUFFIX,midea.com
+DOMAIN-SUFFIX,tcl.com
 
 # Telecom & One-Key Login
 DOMAIN,config.cmpassport.com
@@ -321,6 +336,7 @@ DOMAIN-SUFFIX,yinyuetai.com
 DOMAIN-SUFFIX,yixia.com
 DOMAIN-SUFFIX,yximgs.com
 DOMAIN-SUFFIX,yy.com
+DOMAIN-SUFFIX,yyets.com
 DOMAIN-SUFFIX,yystatic.com
 DOMAIN-SUFFIX,zhanqi.tv
 DOMAIN-SUFFIX,zimuzu.io
@@ -333,9 +349,8 @@ DOMAIN-SUFFIX,zmz2019.com
 DOMAIN-SUFFIX,zmzapi.com
 DOMAIN-SUFFIX,zmzapi.net
 DOMAIN-SUFFIX,zmzfile.com
-DOMAIN-SUFFIX,yyets.com
 
-# Sina, Sohu & Sogo
+# Sina, Sohu & Sogou
 DOMAIN-SUFFIX,go2map.com
 DOMAIN-SUFFIX,leju.com
 DOMAIN-SUFFIX,miaopai.com
@@ -351,9 +366,9 @@ DOMAIN-SUFFIX,sohucs.com
 DOMAIN-SUFFIX,sohuno.com
 DOMAIN-SUFFIX,sohurdc.com
 DOMAIN-SUFFIX,v-56.com
-DOMAIN-SUFFIX,weico.cc
 DOMAIN-SUFFIX,weibo.com
 DOMAIN-SUFFIX,weibocdn.com
+DOMAIN-SUFFIX,weico.cc
 DOMAIN-SUFFIX,xiaoka.tv
 
 # Kingsoft, Iflytek & Meitu
@@ -372,6 +387,7 @@ DOMAIN-SUFFIX,meitustat.com
 # E-Commerce, Life & Travel
 DOMAIN-SUFFIX,58.com
 DOMAIN-SUFFIX,abercrombie.com
+DOMAIN-SUFFIX,appvipshop.com
 DOMAIN-SUFFIX,babytree.com
 DOMAIN-SUFFIX,babytreeimg.com
 DOMAIN-SUFFIX,bitauto.com
@@ -397,6 +413,7 @@ DOMAIN-SUFFIX,mogu.com
 DOMAIN-SUFFIX,mogucdn.com
 DOMAIN-SUFFIX,mogujie.com
 DOMAIN-SUFFIX,nuomi.com
+DOMAIN-SUFFIX,pinduoduo.com
 DOMAIN-SUFFIX,poizon.com
 DOMAIN-SUFFIX,qunar.com
 DOMAIN-SUFFIX,qunarzz.com
@@ -408,14 +425,12 @@ DOMAIN-SUFFIX,trip.com
 DOMAIN-SUFFIX,tuniu.com
 DOMAIN-SUFFIX,tuniucdn.com
 DOMAIN-SUFFIX,vip.com
-DOMAIN-SUFFIX,appvipshop.com
 DOMAIN-SUFFIX,vipstatic.com
 DOMAIN-SUFFIX,weidian.com
 DOMAIN-SUFFIX,womai.com
+DOMAIN-SUFFIX,yangkeduo.com
 DOMAIN-SUFFIX,yhd.com
 DOMAIN-SUFFIX,yihaodianimg.com
-DOMAIN-SUFFIX,pinduoduo.com
-DOMAIN-SUFFIX,yangkeduo.com
 
 # Banking & Finance
 DOMAIN-SUFFIX,95516.com
@@ -428,12 +443,22 @@ DOMAIN-SUFFIX,xueqiu.com
 DOMAIN-SUFFIX,yeepay.com
 
 # Gaming & Game Distribution
-DOMAIN-SUFFIX,4399.com
-DOMAIN-SUFFIX,4399pk.com
-DOMAIN-SUFFIX,5054399.com
+DOMAIN,dl.steam.clngaa.com
+DOMAIN,dl.steam.ksyna.com
+DOMAIN,st.dl.bscstorage.net
+DOMAIN,st.dl.eccdnx.com
+DOMAIN,st.dl.pinyuncloud.com
+DOMAIN,steampipe.steamcontent.tnkjmec.com
+DOMAIN,steampowered.com.8686c.com
+DOMAIN,steamstatic.com.8686c.com
+DOMAIN,wmsjsteam.com
+DOMAIN,xz.pphimalayanrt.com
 DOMAIN-SUFFIX,17173.com
 DOMAIN-SUFFIX,178.com
 DOMAIN-SUFFIX,3dmgame.com
+DOMAIN-SUFFIX,4399.com
+DOMAIN-SUFFIX,4399pk.com
+DOMAIN-SUFFIX,5054399.com
 DOMAIN-SUFFIX,8686c.com
 DOMAIN-SUFFIX,cm.steampowered.com
 DOMAIN-SUFFIX,duowan.com
@@ -451,16 +476,6 @@ DOMAIN-SUFFIX,steamchina.com
 DOMAIN-SUFFIX,steamcontent.com
 DOMAIN-SUFFIX,steamusercontent.com
 DOMAIN-SUFFIX,unrealengine.com
-DOMAIN,dl.steam.clngaa.com
-DOMAIN,dl.steam.ksyna.com
-DOMAIN,st.dl.bscstorage.net
-DOMAIN,st.dl.eccdnx.com
-DOMAIN,st.dl.pinyuncloud.com
-DOMAIN,steampipe.steamcontent.tnkjmec.com
-DOMAIN,steampowered.com.8686c.com
-DOMAIN,steamstatic.com.8686c.com
-DOMAIN,wmsjsteam.com
-DOMAIN,xz.pphimalayanrt.com
 
 # Cloud, CDN & Storage
 DOMAIN-SUFFIX,115.com
@@ -478,9 +493,9 @@ DOMAIN-SUFFIX,onedns.net
 DOMAIN-SUFFIX,ourdvs.com
 DOMAIN-SUFFIX,polyv.net
 DOMAIN-SUFFIX,qbox.me
+DOMAIN-SUFFIX,qiniu.com
 DOMAIN-SUFFIX,qiniucdn.com
 DOMAIN-SUFFIX,qiniudn.com
-DOMAIN-SUFFIX,qiniu.com
 DOMAIN-SUFFIX,staticfile.org
 DOMAIN-SUFFIX,synology.com
 DOMAIN-SUFFIX,umengcloud.com
@@ -631,7 +646,8 @@ DOMAIN-SUFFIX,runoob.com
 DOMAIN-SUFFIX,segmentfault.com
 DOMAIN-SUFFIX,sspai.com
 
-# MyList & Misc
+# Misc
+DOMAIN,i.dell.com
 DOMAIN-SUFFIX,13th.tech
 DOMAIN-SUFFIX,423down.com
 DOMAIN-SUFFIX,bokecc.com
@@ -647,4 +663,3 @@ DOMAIN-SUFFIX,pdfwifi.com
 DOMAIN-SUFFIX,qupu123.com
 DOMAIN-SUFFIX,zhenguanyu.biz
 DOMAIN-SUFFIX,zhenguanyu.com
-DOMAIN,i.dell.com
