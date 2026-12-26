@@ -1,8 +1,8 @@
-# Apple Rule-Set for Surge
-# Usage: RULE-SET,https://blankmagic.github.io/Surge/rule/Apple.list,DIRECT
+# Apple
+# RULE-SET,https://blankmagic.github.io/Surge/rule/Apple.list,DIRECT
 
 # Apple Domains & Keywords
-# 核心域名（Apple / iCloud / 静态资源 / CloudKit），确保 Apple 流量命中本表走 Apple 组
+# 核心域名（Apple / iCloud / 静态资源 / CloudKit）
 DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,mzstatic.com
