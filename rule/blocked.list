@@ -1,5 +1,5 @@
-# Blocked Domains Rule-Set for Surge (RULE-SET Format)
-# Usage: RULE-SET,https://blankmagic.github.io/Surge/rule/blocked.list,Proxy
+# Blocked Domains
+# RULE-SET,https://blankmagic.github.io/Surge/rule/blocked.list,Proxy
 
 # AI & LLM Services
 DOMAIN-SUFFIX,openai.com
