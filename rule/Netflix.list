@@ -1,5 +1,5 @@
-# Netflix Rule-Set for Surge
-# Usage: RULE-SET,https://blankmagic.github.io/Surge/rule/Netflix.list,Netflix
+# Netflix
+# RULE-SET,https://blankmagic.github.io/Surge/rule/Netflix.list,Netflix
 
 # Netflix Domains
 DOMAIN-SUFFIX,fast.com
