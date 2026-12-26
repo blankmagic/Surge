@@ -1,5 +1,5 @@
-# Domestic Direct Domains Rule-Set for Surge
-# Usage: RULE-SET,https://blankmagic.github.io/Surge/rule/domestic.list,CN
+# Domestic Direct Domains
+# RULE-SET,https://blankmagic.github.io/Surge/rule/domestic.list,CN
 
 # China Top-Level Domains
 DOMAIN-SUFFIX,cn
