@@ -1,9 +1,9 @@
 # Nike Run Club (NRC)
+# RULE-SET,https://blankmagic.github.io/Surge/rule/NRC.list,Proxy
 
 # Nike Run Core & Auth
 DOMAIN-SUFFIX,nike.com
-DOMAIN-SUFFIX,nikecloud.com
 DOMAIN-SUFFIX,nikecdn.com
+DOMAIN-SUFFIX,nikecloud.com
 DOMAIN-SUFFIX,static-nike.com
 DOMAIN-SUFFIX,swoo.sh
-DOMAIN-SUFFIX,swoosh.com

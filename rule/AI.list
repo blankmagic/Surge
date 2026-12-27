@@ -1,15 +1,5 @@
 # AI Services
-# OpenAI
-DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
-DOMAIN,openaicomproductionae4b.blob.core.windows.net
-DOMAIN-SUFFIX,ai.com
-DOMAIN-SUFFIX,chat.com
-DOMAIN-SUFFIX,chatgpt.com
-DOMAIN-SUFFIX,chatgpt.site
-DOMAIN-SUFFIX,oaistatic.com
-DOMAIN-SUFFIX,oaiusercontent.com
-DOMAIN-SUFFIX,openai.com
-DOMAIN-SUFFIX,sora.com
+# RULE-SET,https://blankmagic.github.io/Surge/rule/AI.list,AI
 
 # Claude
 DOMAIN,cdn.usefathom.com
@@ -19,60 +9,15 @@ DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claudeusercontent.com
 
-# Gemini
-DOMAIN,antigravity-unleash.goog
-DOMAIN,antigravity.google
-DOMAIN,jules.google.com
-DOMAIN-SUFFIX,ai.google.dev
-DOMAIN-SUFFIX,aistudio.google.com
-DOMAIN-SUFFIX,bard.google.com
-DOMAIN-SUFFIX,colab.google
-DOMAIN-SUFFIX,colab.research.google.com
-DOMAIN-SUFFIX,deepmind.com
-DOMAIN-SUFFIX,deepmind.google
-DOMAIN-SUFFIX,developerprofiles.google.com
-DOMAIN-SUFFIX,g.ai
-DOMAIN-SUFFIX,gemini.google
-DOMAIN-SUFFIX,gemini.google.com
-DOMAIN-SUFFIX,generativeai.google
-DOMAIN-SUFFIX,makersuite.google.com
-DOMAIN-SUFFIX,notebooklm.google
-DOMAIN-SUFFIX,notebooklm.google.com
-DOMAIN-SUFFIX,apis.google.com
-DOMAIN-SUFFIX,clients4.google.com
-DOMAIN-SUFFIX,clients6.google.com
-DOMAIN-SUFFIX,googleapis.com
-DOMAIN-SUFFIX,googleusercontent.com
-# Google 登录（Gemini / AI Studio 需要；如已有 Google 分流可删除）
-DOMAIN,accounts.google.com
-
-# Grok
-DOMAIN-SUFFIX,grok.com
-DOMAIN-SUFFIX,x.ai
-# Grok 用 X 登录时需要（如已有社交分流可删除下面两行）
-# DOMAIN-SUFFIX,x.com
-# DOMAIN-SUFFIX,twimg.com
-
-# Perplexity
-DOMAIN,pplx-res.cloudinary.com
-DOMAIN-SUFFIX,perplexity.ai
-DOMAIN-SUFFIX,perplexity.com
-DOMAIN-SUFFIX,pplx.ai
-
-# Muse / Meta AI
-DOMAIN-SUFFIX,muse.ai
-DOMAIN-SUFFIX,meta.ai
-DOMAIN-SUFFIX,meta.com
-DOMAIN-SUFFIX,metaaivm.com
-DOMAIN-SUFFIX,metaaiusercontent.com
-DOMAIN-SUFFIX,ecto1usercontent.com
-DOMAIN-SUFFIX,meta-agents-apps.workers.dev
-# Meta 登录与媒体（如已有 Facebook/Instagram 分流且排在前面，可删除下面五行）
-DOMAIN-SUFFIX,facebook.com
-DOMAIN-SUFFIX,instagram.com
-DOMAIN-SUFFIX,fbcdn.net
-DOMAIN-SUFFIX,cdninstagram.com
-DOMAIN-SUFFIX,fbsbx.com
+# Coding
+DOMAIN,api.jetbrains.ai
+DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,cursorapi.com
+DOMAIN-SUFFIX,cursorvm.com
+DOMAIN-SUFFIX,grazie.ai
+DOMAIN-SUFFIX,trae.ai
 
 # Copilot
 DOMAIN,api.msn.com
@@ -93,26 +38,49 @@ DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io
 DOMAIN-SUFFIX,edgeservices.bing.com
 DOMAIN-SUFFIX,githubcopilot.com
 
-# Coding
-DOMAIN,api.jetbrains.ai
-DOMAIN-SUFFIX,cursor-cdn.com
-DOMAIN-SUFFIX,cursor.com
-DOMAIN-SUFFIX,cursor.sh
-DOMAIN-SUFFIX,cursorapi.com
-DOMAIN-SUFFIX,cursorvm.com
-DOMAIN-SUFFIX,grazie.ai
-DOMAIN-SUFFIX,trae.ai
+# Gemini
+DOMAIN,accounts.google.com
+DOMAIN,antigravity-unleash.goog
+DOMAIN,antigravity.google
+DOMAIN,jules.google.com
+DOMAIN-SUFFIX,ai.google.dev
+DOMAIN-SUFFIX,aistudio.google.com
+DOMAIN-SUFFIX,apis.google.com
+DOMAIN-SUFFIX,clients4.google.com
+DOMAIN-SUFFIX,clients6.google.com
+DOMAIN-SUFFIX,colab.google
+DOMAIN-SUFFIX,colab.research.google.com
+DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,deepmind.google
+DOMAIN-SUFFIX,developerprofiles.google.com
+DOMAIN-SUFFIX,g.ai
+DOMAIN-SUFFIX,gemini.google
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,generativeai.google
+DOMAIN-SUFFIX,makersuite.google.com
+DOMAIN-SUFFIX,notebooklm.google
+DOMAIN-SUFFIX,notebooklm.google.com
+# Google 登录（Gemini / AI Studio 需要；如已有 Google 分流可删除）
+
+# Grok
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,x.ai
+# Grok 用 X 登录时需要取消注释 x.com、twimg.com（如已有社交分流可忽略）
 
 # Misc
 DOMAIN-SUFFIX,arena.ai
+DOMAIN-SUFFIX,character.ai
 DOMAIN-SUFFIX,civitai.com
 DOMAIN-SUFFIX,clipdrop.co
+DOMAIN-SUFFIX,cohere.com
 DOMAIN-SUFFIX,dify.ai
+DOMAIN-SUFFIX,elevenlabs.io
 DOMAIN-SUFFIX,groq.com
 DOMAIN-SUFFIX,hf.co
 DOMAIN-SUFFIX,hf.space
 DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,jasper.ai
+DOMAIN-SUFFIX,lovable.dev
 DOMAIN-SUFFIX,manus.im
 DOMAIN-SUFFIX,manuscdn.com
 DOMAIN-SUFFIX,midjourney.com
@@ -121,4 +89,42 @@ DOMAIN-SUFFIX,openart.ai
 DOMAIN-SUFFIX,openrouter.ai
 DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,poecdn.net
-DOMAIN-SUFFIX,wp.com
+DOMAIN-SUFFIX,replicate.com
+DOMAIN-SUFFIX,replit.com
+DOMAIN-SUFFIX,runwayml.com
+DOMAIN-SUFFIX,stability.ai
+DOMAIN-SUFFIX,suno.com
+DOMAIN-SUFFIX,windsurf.com
+
+# Muse / Meta AI
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fbsbx.com
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,meta-agents-apps.workers.dev
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,muse.ai
+# Meta 登录与媒体 facebook/instagram 等（如已有社交分流且排在前面可删除）
+
+# OpenAI
+DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+DOMAIN,openaicomproductionae4b.blob.core.windows.net
+DOMAIN-SUFFIX,ai.com
+DOMAIN-SUFFIX,chat.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,chatgpt.site
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,sora.com
+
+# Perplexity
+DOMAIN,pplx-res.cloudinary.com
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,perplexity.com
+DOMAIN-SUFFIX,pplx.ai

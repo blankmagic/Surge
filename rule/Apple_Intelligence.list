@@ -1,7 +1,8 @@
 # Apple Intelligence
+# RULE-SET,https://blankmagic.github.io/Surge/rule/Apple_Intelligence.list,Apple
 
-DOMAIN,apple-relay.fastly-edge.com
-DOMAIN,apple-relay.cloudflare.com
-DOMAIN,cp4.cloudflare.com
+# Apple Intelligence Relay Domains
 DOMAIN,apple-relay.apple.com
+DOMAIN,apple-relay.cloudflare.com
+DOMAIN,apple-relay.fastly-edge.com
 DOMAIN,gspe1-ssl.ls.apple.com
