@@ -3,6 +3,7 @@
 <div align="center" markdown="1">
 
 [![Stars](https://img.shields.io/github/stars/blankmagic/Surge)](https://github.com/blankmagic/Surge/stargazers)
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=blankmagic.Surge)
 [![Forks](https://img.shields.io/github/forks/blankmagic/Surge)](https://github.com/blankmagic/Surge/network/members)
 [![Last Commit](https://img.shields.io/github/last-commit/blankmagic/Surge)](https://github.com/blankmagic/Surge/commits/main)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey)](http://creativecommons.org/licenses/by-nc-sa/4.0/)
