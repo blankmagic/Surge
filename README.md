@@ -9,8 +9,6 @@
 
 [配置文件](#-配置文件) · [规则集](#-规则集) · [官方资源](#-surge-官方资源) · [特别感谢](#-特别感谢)
 
-📖 [理解 Surge](https://manual.nssurge.com/book/understanding-surge/cn/) · 💬 [Telegram 频道](https://t.me/Surge_classroom)
-
 </div>
 
 ---
