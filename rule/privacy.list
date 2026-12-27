@@ -1,6 +1,22 @@
 # Privacy & Telemetry Block
 # RULE-SET,https://blankmagic.github.io/Surge/rule/privacy.list,AdBlock
 
+# App Telemetry & Crash Reporting Subdomains
+DOMAIN,data.flurry.com
+DOMAIN,hm.baidu.com
+DOMAIN,log.snssdk.com
+DOMAIN,log.umsns.com
+DOMAIN,logs.amap.com
+DOMAIN,mcs.snssdk.com
+DOMAIN,metrics.icloud.com
+DOMAIN,metrics.mzstatic.com
+DOMAIN,mon.snssdk.com
+DOMAIN,otheve.beacon.qq.com
+DOMAIN,securemetrics.apple.com
+DOMAIN,supportmetrics.apple.com
+DOMAIN-SUFFIX,crashlytics.com
+DOMAIN-SUFFIX,sentry.io
+
 # Attribution & Tracking SDKs
 DOMAIN-SUFFIX,adjust.com
 DOMAIN-SUFFIX,adjust.io
@@ -27,37 +43,6 @@ DOMAIN-SUFFIX,umeng.com
 DOMAIN-SUFFIX,umengcloud.com
 DOMAIN-SUFFIX,xdrig.com
 
-# App Telemetry & Crash Reporting Subdomains
-DOMAIN,data.flurry.com
-DOMAIN,hm.baidu.com
-DOMAIN,log.snssdk.com
-DOMAIN,log.umsns.com
-DOMAIN,logs.amap.com
-DOMAIN,mcs.snssdk.com
-DOMAIN,metrics.icloud.com
-DOMAIN,metrics.mzstatic.com
-DOMAIN,mon.snssdk.com
-DOMAIN,otheve.beacon.qq.com
-DOMAIN,securemetrics.apple.com
-DOMAIN,supportmetrics.apple.com
-DOMAIN-SUFFIX,crashlytics.com
-DOMAIN-SUFFIX,sentry.io
-
-# Web Trackers
-DOMAIN,analytics.tiktok.com
-DOMAIN,bat.bing.com
-DOMAIN,connect.facebook.net
-DOMAIN-SUFFIX,amplitude.com
-DOMAIN-SUFFIX,clarity.ms
-DOMAIN-SUFFIX,doubleclick.net
-DOMAIN-SUFFIX,fullstory.com
-DOMAIN-SUFFIX,google-analytics.com
-DOMAIN-SUFFIX,googleadservices.com
-DOMAIN-SUFFIX,googlesyndication.com
-DOMAIN-SUFFIX,googletagmanager.com
-DOMAIN-SUFFIX,hotjar.com
-DOMAIN-SUFFIX,segment.io
-
 # HTTPDNS Domains
 DOMAIN,dns.weixin.qq.com
 DOMAIN,dns.weixin.qq.com.cn
@@ -78,3 +63,18 @@ DOMAIN-SUFFIX,httpdns.pro
 # HTTPDNS IPv4 CIDR
 IP-CIDR,119.29.29.98/32,no-resolve
 IP-CIDR,119.29.29.99/32,no-resolve
+
+# Web Trackers
+DOMAIN,analytics.tiktok.com
+DOMAIN,bat.bing.com
+DOMAIN,connect.facebook.net
+DOMAIN-SUFFIX,amplitude.com
+DOMAIN-SUFFIX,clarity.ms
+DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,fullstory.com
+DOMAIN-SUFFIX,google-analytics.com
+DOMAIN-SUFFIX,googleadservices.com
+DOMAIN-SUFFIX,googlesyndication.com
+DOMAIN-SUFFIX,googletagmanager.com
+DOMAIN-SUFFIX,hotjar.com
+DOMAIN-SUFFIX,segment.io

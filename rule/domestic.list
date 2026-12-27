@@ -1,16 +1,17 @@
 # Domestic Direct Domains
 # RULE-SET,https://blankmagic.github.io/Surge/rule/domestic.list,CN
 
-# China Top-Level Domains
-DOMAIN-SUFFIX,cn
-DOMAIN-SUFFIX,xn--55qx5d
-DOMAIN-SUFFIX,xn--fiqs8s
-DOMAIN-SUFFIX,xn--io0a7i
-
-# Domain Keywords
-DOMAIN-KEYWORD,ccgslb
-DOMAIN-KEYWORD,chinacache
-DOMAIN-KEYWORD,vpimg
+# 360
+DOMAIN-SUFFIX,360.com
+DOMAIN-SUFFIX,360kuai.com
+DOMAIN-SUFFIX,360safe.com
+DOMAIN-SUFFIX,dhrest.com
+DOMAIN-SUFFIX,qhimg.com
+DOMAIN-SUFFIX,qhres.com
+DOMAIN-SUFFIX,qhstatic.com
+DOMAIN-SUFFIX,qhupdate.com
+DOMAIN-SUFFIX,qihucdn.com
+DOMAIN-SUFFIX,so.com
 
 # Alibaba & Taobao
 DOMAIN-SUFFIX,1688.com
@@ -50,27 +51,45 @@ DOMAIN-SUFFIX,ucweb.com
 DOMAIN-SUFFIX,ykimg.com
 DOMAIN-SUFFIX,youku.com
 
-# Tencent & WeChat
-DOMAIN-SUFFIX,foxmail.com
-DOMAIN-SUFFIX,gtimg.com
-DOMAIN-SUFFIX,idqqimg.com
-DOMAIN-SUFFIX,igamecj.com
-DOMAIN-SUFFIX,myapp.com
-DOMAIN-SUFFIX,myqcloud.com
-DOMAIN-SUFFIX,qcloud.com
-DOMAIN-SUFFIX,qcloudcdn.com
-DOMAIN-SUFFIX,qq.com
-DOMAIN-SUFFIX,qqmail.com
-DOMAIN-SUFFIX,qqurl.com
-DOMAIN-SUFFIX,smtcdns.com
-DOMAIN-SUFFIX,smtcdns.net
-DOMAIN-SUFFIX,tencent-cloud.net
-DOMAIN-SUFFIX,tencent.com
-DOMAIN-SUFFIX,tencentmind.com
-DOMAIN-SUFFIX,tenpay.com
-DOMAIN-SUFFIX,wechat.com
-DOMAIN-SUFFIX,weixin.com
-DOMAIN-SUFFIX,weiyun.com
+# Baidu
+DOMAIN-SUFFIX,baidu.com
+DOMAIN-SUFFIX,baidubcr.com
+DOMAIN-SUFFIX,baidupan.com
+DOMAIN-SUFFIX,baidupcs.com
+DOMAIN-SUFFIX,baidustatic.com
+DOMAIN-SUFFIX,bcebos.com
+DOMAIN-SUFFIX,bdimg.com
+DOMAIN-SUFFIX,bdstatic.com
+DOMAIN-SUFFIX,bdurl.net
+DOMAIN-SUFFIX,hao123.com
+DOMAIN-SUFFIX,hao123img.com
+DOMAIN-SUFFIX,jomodns.com
+DOMAIN-SUFFIX,yunjiasu-cdn.net
+
+# Banking & Finance
+DOMAIN-SUFFIX,95516.com
+DOMAIN-SUFFIX,abchina.com
+DOMAIN-SUFFIX,cmbchina.com
+DOMAIN-SUFFIX,dfcfw.com
+DOMAIN-SUFFIX,eastmoney.com
+DOMAIN-SUFFIX,ecitic.com
+DOMAIN-SUFFIX,xueqiu.com
+DOMAIN-SUFFIX,yeepay.com
+
+# Bilibili & AcFun
+DOMAIN-SUFFIX,acfun.tv
+DOMAIN-SUFFIX,acg.tv
+DOMAIN-SUFFIX,acgvideo.com
+DOMAIN-SUFFIX,aixifan.com
+DOMAIN-SUFFIX,b23.tv
+DOMAIN-SUFFIX,biliapi.com
+DOMAIN-SUFFIX,biliapi.net
+DOMAIN-SUFFIX,bilibili.com
+DOMAIN-SUFFIX,biligame.com
+DOMAIN-SUFFIX,biligame.net
+DOMAIN-SUFFIX,bilivideo.com
+DOMAIN-SUFFIX,hdslb.com
+DOMAIN-SUFFIX,im9.com
 
 # ByteDance & Douyin
 DOMAIN-SUFFIX,amemv.com
@@ -111,21 +130,6 @@ DOMAIN-SUFFIX,zijieimg.com
 DOMAIN-SUFFIX,zjbyte.com
 DOMAIN-SUFFIX,zjcdn.com
 
-# Baidu
-DOMAIN-SUFFIX,baidu.com
-DOMAIN-SUFFIX,baidubcr.com
-DOMAIN-SUFFIX,baidupan.com
-DOMAIN-SUFFIX,baidupcs.com
-DOMAIN-SUFFIX,baidustatic.com
-DOMAIN-SUFFIX,bcebos.com
-DOMAIN-SUFFIX,bdimg.com
-DOMAIN-SUFFIX,bdstatic.com
-DOMAIN-SUFFIX,bdurl.net
-DOMAIN-SUFFIX,hao123.com
-DOMAIN-SUFFIX,hao123img.com
-DOMAIN-SUFFIX,jomodns.com
-DOMAIN-SUFFIX,yunjiasu-cdn.net
-
 # China AI
 DOMAIN-SUFFIX,deepseek.com
 DOMAIN-SUFFIX,doubao.com
@@ -133,201 +137,65 @@ DOMAIN-SUFFIX,kimi.com
 DOMAIN-SUFFIX,minimax.com
 DOMAIN-SUFFIX,stepfun.com
 
-# Bilibili & AcFun
-DOMAIN-SUFFIX,acfun.tv
-DOMAIN-SUFFIX,acg.tv
-DOMAIN-SUFFIX,acgvideo.com
-DOMAIN-SUFFIX,aixifan.com
-DOMAIN-SUFFIX,b23.tv
-DOMAIN-SUFFIX,biliapi.com
-DOMAIN-SUFFIX,biliapi.net
-DOMAIN-SUFFIX,bilibili.com
-DOMAIN-SUFFIX,biligame.com
-DOMAIN-SUFFIX,biligame.net
-DOMAIN-SUFFIX,bilivideo.com
-DOMAIN-SUFFIX,hdslb.com
-DOMAIN-SUFFIX,im9.com
+# China Top-Level Domains
+DOMAIN-SUFFIX,cn
+DOMAIN-SUFFIX,xn--55qx5d
+DOMAIN-SUFFIX,xn--fiqs8s
+DOMAIN-SUFFIX,xn--io0a7i
 
-# JD
-DOMAIN-SUFFIX,360buy.com
-DOMAIN-SUFFIX,360buyimg.com
-DOMAIN-SUFFIX,jcloudcs.com
-DOMAIN-SUFFIX,jd.com
-DOMAIN-SUFFIX,jd.hk
-DOMAIN-SUFFIX,jdcloud.com
-DOMAIN-SUFFIX,jdpay.com
+# Cloud, CDN & Storage
+DOMAIN-SUFFIX,115.com
+DOMAIN-SUFFIX,baomitu.com
+DOMAIN-SUFFIX,bootcss.com
+DOMAIN-SUFFIX,bytefcdnrd.com
+DOMAIN-SUFFIX,clouddn.com
+DOMAIN-SUFFIX,cloudxns.net
+DOMAIN-SUFFIX,edgesrv.com
+DOMAIN-SUFFIX,jiasule.com
+DOMAIN-SUFFIX,lanzou.com
+DOMAIN-SUFFIX,lanzoui.com
+DOMAIN-SUFFIX,lanzoux.com
+DOMAIN-SUFFIX,lxdns.com
+DOMAIN-SUFFIX,onedns.net
+DOMAIN-SUFFIX,ourdvs.com
+DOMAIN-SUFFIX,qbox.me
+DOMAIN-SUFFIX,qiniu.com
+DOMAIN-SUFFIX,qiniucdn.com
+DOMAIN-SUFFIX,qiniudn.com
+DOMAIN-SUFFIX,staticfile.org
+DOMAIN-SUFFIX,upaiyun.com
+DOMAIN-SUFFIX,upyun.com
+DOMAIN-SUFFIX,uxengine.net
+DOMAIN-SUFFIX,wscdns.com
+DOMAIN-SUFFIX,xslb.net
+DOMAIN-SUFFIX,ys168.com
 
-# NetEase
-DOMAIN-SUFFIX,126.com
-DOMAIN-SUFFIX,126.net
-DOMAIN-SUFFIX,127.net
-DOMAIN-SUFFIX,163.com
-DOMAIN-SUFFIX,163yun.com
-DOMAIN-SUFFIX,cn163.net
-DOMAIN-SUFFIX,lofter.com
-DOMAIN-SUFFIX,netease.com
-DOMAIN-SUFFIX,ydstatic.com
-DOMAIN-SUFFIX,youdao.com
+# Dev & Utilities
+DOMAIN-SUFFIX,51cto.com
+DOMAIN-SUFFIX,algocasts.io
+DOMAIN-SUFFIX,asklink.com
+DOMAIN-SUFFIX,cnblogs.com
+DOMAIN-SUFFIX,csdn.net
+DOMAIN-SUFFIX,element-plus.org
+DOMAIN-SUFFIX,ewqcxz.com
+DOMAIN-SUFFIX,fir.im
+DOMAIN-SUFFIX,ithome.com
+DOMAIN-SUFFIX,landiannews.com
+DOMAIN-SUFFIX,oschina.net
+DOMAIN-SUFFIX,runoob.com
+DOMAIN-SUFFIX,segmentfault.com
+DOMAIN-SUFFIX,sspai.com
 
-# 360
-DOMAIN-SUFFIX,360.com
-DOMAIN-SUFFIX,360kuai.com
-DOMAIN-SUFFIX,360safe.com
-DOMAIN-SUFFIX,dhrest.com
-DOMAIN-SUFFIX,qhimg.com
-DOMAIN-SUFFIX,qhres.com
-DOMAIN-SUFFIX,qhstatic.com
-DOMAIN-SUFFIX,qhupdate.com
-DOMAIN-SUFFIX,qihucdn.com
-DOMAIN-SUFFIX,so.com
+# DNS & IP Services
+DOMAIN-SUFFIX,dns.alidns.com
+DOMAIN-SUFFIX,doh.pub
+DOMAIN-SUFFIX,ipip.net
+IP-CIDR,1.12.12.12/32,no-resolve
 
-# Xiaomi
-DOMAIN-SUFFIX,duokan.com
-DOMAIN-SUFFIX,mi-img.com
-DOMAIN-SUFFIX,mi.com
-DOMAIN-SUFFIX,miui.com
-DOMAIN-SUFFIX,xiaomi.com
-DOMAIN-SUFFIX,xiaomi.net
-DOMAIN-SUFFIX,xiaomicp.com
-
-# Huawei & Honor
-DOMAIN-SUFFIX,dbankcdn.com
-DOMAIN-SUFFIX,hc-cdn.com
-DOMAIN-SUFFIX,hicloud.com
-DOMAIN-SUFFIX,hihonor.com
-DOMAIN-SUFFIX,honor.com
-DOMAIN-SUFFIX,huawei.com
-DOMAIN-SUFFIX,huaweicloud.com
-DOMAIN-SUFFIX,huaweishop.net
-DOMAIN-SUFFIX,hwccpc.com
-DOMAIN-SUFFIX,vmall.com
-DOMAIN-SUFFIX,vmallres.com
-
-# Oppo, OnePlus & Realme
-DOMAIN-SUFFIX,allawnfs.com
-DOMAIN-SUFFIX,allawno.com
-DOMAIN-SUFFIX,allawntech.com
-DOMAIN-SUFFIX,coloros.com
-DOMAIN-SUFFIX,heytap.com
-DOMAIN-SUFFIX,heytapcs.com
-DOMAIN-SUFFIX,heytapdownload.com
-DOMAIN-SUFFIX,heytapimage.com
-DOMAIN-SUFFIX,heytapmobi.com
-DOMAIN-SUFFIX,oneplus.com
-DOMAIN-SUFFIX,oppo.com
-DOMAIN-SUFFIX,oppoer.me
-DOMAIN-SUFFIX,oppomobile.com
-DOMAIN-SUFFIX,realme.com
-
-# Vivo & Meizu
-DOMAIN-SUFFIX,meizu.com
-DOMAIN-SUFFIX,vivo.com
-
-# Home Appliances
-DOMAIN-SUFFIX,gree.com
-DOMAIN-SUFFIX,haier.com
-DOMAIN-SUFFIX,hisense.com
-DOMAIN-SUFFIX,lenovo.com
-DOMAIN-SUFFIX,midea.com
-DOMAIN-SUFFIX,tcl.com
-
-# Telecom & One-Key Login
-DOMAIN-SUFFIX,10010.com
-DOMAIN-SUFFIX,21cn.com
-DOMAIN-SUFFIX,cmpassport.com
-DOMAIN-SUFFIX,id6.me
-DOMAIN-SUFFIX,migucloud.com
-DOMAIN-SUFFIX,miguvideo.com
-
-# Meituan & DiDi
-DOMAIN-SUFFIX,dianping.com
-DOMAIN-SUFFIX,didialift.com
-DOMAIN-SUFFIX,dpfile.com
-DOMAIN-SUFFIX,maoyan.com
-DOMAIN-SUFFIX,meituan.com
-DOMAIN-SUFFIX,meituan.net
-DOMAIN-SUFFIX,sankuai.com
-DOMAIN-SUFFIX,udache.com
-DOMAIN-SUFFIX,xiaojukeji.com
-
-# Video, Music & Live Streaming
-DOMAIN-SUFFIX,71.am
-DOMAIN-SUFFIX,71edge.com
-DOMAIN-SUFFIX,cctv.com
-DOMAIN-SUFFIX,cctvpic.com
-DOMAIN-SUFFIX,cibntv.net
-DOMAIN-SUFFIX,douyu.com
-DOMAIN-SUFFIX,douyu.tv
-DOMAIN-SUFFIX,douyuscdn.com
-DOMAIN-SUFFIX,douyutv.com
-DOMAIN-SUFFIX,fantasy.tv
-DOMAIN-SUFFIX,gifshow.com
-DOMAIN-SUFFIX,got001.com
-DOMAIN-SUFFIX,hitv.com
-DOMAIN-SUFFIX,huajiao.com
-DOMAIN-SUFFIX,hunantv.com
-DOMAIN-SUFFIX,huya.com
-DOMAIN-SUFFIX,iqiyi.com
-DOMAIN-SUFFIX,iqiyipic.com
-DOMAIN-SUFFIX,koowo.com
-DOMAIN-SUFFIX,kspkg.com
-DOMAIN-SUFFIX,kuaishou.com
-DOMAIN-SUFFIX,kugou.com
-DOMAIN-SUFFIX,letvimg.com
-DOMAIN-SUFFIX,letvlive.com
-DOMAIN-SUFFIX,letvstore.com
-DOMAIN-SUFFIX,livechina.com
-DOMAIN-SUFFIX,lizhi.fm
-DOMAIN-SUFFIX,lizhi.io
-DOMAIN-SUFFIX,lizhifm.com
-DOMAIN-SUFFIX,luoo.net
-DOMAIN-SUFFIX,mgtv.com
-DOMAIN-SUFFIX,p4pfile.com
-DOMAIN-SUFFIX,polyv.net
-DOMAIN-SUFFIX,pplive.com
-DOMAIN-SUFFIX,ppsimg.com
-DOMAIN-SUFFIX,pptv.com
-DOMAIN-SUFFIX,qiyi.com
-DOMAIN-SUFFIX,qiyipic.com
-DOMAIN-SUFFIX,qy.net
-DOMAIN-SUFFIX,taihe.com
-DOMAIN-SUFFIX,tudou.com
-DOMAIN-SUFFIX,videocc.net
-DOMAIN-SUFFIX,ximalaya.com
-DOMAIN-SUFFIX,xmcdn.com
-DOMAIN-SUFFIX,yinyuetai.com
-DOMAIN-SUFFIX,yximgs.com
-DOMAIN-SUFFIX,yy.com
-DOMAIN-SUFFIX,yystatic.com
-DOMAIN-SUFFIX,zhanqi.tv
-
-# Sina, Sohu & Sogou
-DOMAIN-SUFFIX,go2map.com
-DOMAIN-SUFFIX,leju.com
-DOMAIN-SUFFIX,sina.com
-DOMAIN-SUFFIX,sinaimg.com
-DOMAIN-SUFFIX,sogo.com
-DOMAIN-SUFFIX,sogou.com
-DOMAIN-SUFFIX,sogoucdn.com
-DOMAIN-SUFFIX,sohu-inc.com
-DOMAIN-SUFFIX,sohu.com
-DOMAIN-SUFFIX,sohucs.com
-DOMAIN-SUFFIX,sohuno.com
-DOMAIN-SUFFIX,sohurdc.com
-DOMAIN-SUFFIX,weibo.com
-DOMAIN-SUFFIX,weibocdn.com
-DOMAIN-SUFFIX,weico.cc
-
-# Kingsoft, Iflytek & Meitu
-DOMAIN-SUFFIX,iciba.com
-DOMAIN-SUFFIX,iflyink.com
-DOMAIN-SUFFIX,iflyrec.com
-DOMAIN-SUFFIX,iflytek.com
-DOMAIN-SUFFIX,ksosoft.com
-DOMAIN-SUFFIX,ksyun.com
-DOMAIN-SUFFIX,ksyungslb.com
-DOMAIN-SUFFIX,meitu.com
-DOMAIN-SUFFIX,meitudata.com
+# Domain Keywords
+DOMAIN-KEYWORD,ccgslb
+DOMAIN-KEYWORD,chinacache
+DOMAIN-KEYWORD,vpimg
 
 # E-Commerce, Life & Travel
 DOMAIN-SUFFIX,58.com
@@ -368,16 +236,6 @@ DOMAIN-SUFFIX,weidian.com
 DOMAIN-SUFFIX,womai.com
 DOMAIN-SUFFIX,yangkeduo.com
 
-# Banking & Finance
-DOMAIN-SUFFIX,95516.com
-DOMAIN-SUFFIX,abchina.com
-DOMAIN-SUFFIX,cmbchina.com
-DOMAIN-SUFFIX,dfcfw.com
-DOMAIN-SUFFIX,eastmoney.com
-DOMAIN-SUFFIX,ecitic.com
-DOMAIN-SUFFIX,xueqiu.com
-DOMAIN-SUFFIX,yeepay.com
-
 # Gaming & Game Distribution
 DOMAIN,dl.steam.clngaa.com
 DOMAIN,dl.steam.ksyna.com
@@ -402,38 +260,97 @@ DOMAIN-SUFFIX,steamchina.com
 DOMAIN-SUFFIX,steamcontent.com
 DOMAIN-SUFFIX,steamusercontent.com
 
-# Cloud, CDN & Storage
-DOMAIN-SUFFIX,115.com
-DOMAIN-SUFFIX,baomitu.com
-DOMAIN-SUFFIX,bootcss.com
-DOMAIN-SUFFIX,bytefcdnrd.com
-DOMAIN-SUFFIX,clouddn.com
-DOMAIN-SUFFIX,cloudxns.net
-DOMAIN-SUFFIX,edgesrv.com
-DOMAIN-SUFFIX,jiasule.com
-DOMAIN-SUFFIX,lanzou.com
-DOMAIN-SUFFIX,lanzoui.com
-DOMAIN-SUFFIX,lanzoux.com
-DOMAIN-SUFFIX,lxdns.com
-DOMAIN-SUFFIX,onedns.net
-DOMAIN-SUFFIX,ourdvs.com
-DOMAIN-SUFFIX,qbox.me
-DOMAIN-SUFFIX,qiniu.com
-DOMAIN-SUFFIX,qiniucdn.com
-DOMAIN-SUFFIX,qiniudn.com
-DOMAIN-SUFFIX,staticfile.org
-DOMAIN-SUFFIX,upaiyun.com
-DOMAIN-SUFFIX,upyun.com
-DOMAIN-SUFFIX,uxengine.net
-DOMAIN-SUFFIX,wscdns.com
-DOMAIN-SUFFIX,xslb.net
-DOMAIN-SUFFIX,ys168.com
+# Home Appliances
+DOMAIN-SUFFIX,gree.com
+DOMAIN-SUFFIX,haier.com
+DOMAIN-SUFFIX,hisense.com
+DOMAIN-SUFFIX,lenovo.com
+DOMAIN-SUFFIX,midea.com
+DOMAIN-SUFFIX,tcl.com
 
-# DNS & IP Services
-DOMAIN-SUFFIX,dns.alidns.com
-DOMAIN-SUFFIX,doh.pub
-DOMAIN-SUFFIX,ipip.net
-IP-CIDR,1.12.12.12/32,no-resolve
+# Huawei & Honor
+DOMAIN-SUFFIX,dbankcdn.com
+DOMAIN-SUFFIX,hc-cdn.com
+DOMAIN-SUFFIX,hicloud.com
+DOMAIN-SUFFIX,hihonor.com
+DOMAIN-SUFFIX,honor.com
+DOMAIN-SUFFIX,huawei.com
+DOMAIN-SUFFIX,huaweicloud.com
+DOMAIN-SUFFIX,huaweishop.net
+DOMAIN-SUFFIX,hwccpc.com
+DOMAIN-SUFFIX,vmall.com
+DOMAIN-SUFFIX,vmallres.com
+
+# JD
+DOMAIN-SUFFIX,360buy.com
+DOMAIN-SUFFIX,360buyimg.com
+DOMAIN-SUFFIX,jcloudcs.com
+DOMAIN-SUFFIX,jd.com
+DOMAIN-SUFFIX,jd.hk
+DOMAIN-SUFFIX,jdcloud.com
+DOMAIN-SUFFIX,jdpay.com
+
+# Kingsoft, Iflytek & Meitu
+DOMAIN-SUFFIX,iciba.com
+DOMAIN-SUFFIX,iflyink.com
+DOMAIN-SUFFIX,iflyrec.com
+DOMAIN-SUFFIX,iflytek.com
+DOMAIN-SUFFIX,ksosoft.com
+DOMAIN-SUFFIX,ksyun.com
+DOMAIN-SUFFIX,ksyungslb.com
+DOMAIN-SUFFIX,meitu.com
+DOMAIN-SUFFIX,meitudata.com
+
+# Meituan & DiDi
+DOMAIN-SUFFIX,dianping.com
+DOMAIN-SUFFIX,didialift.com
+DOMAIN-SUFFIX,dpfile.com
+DOMAIN-SUFFIX,maoyan.com
+DOMAIN-SUFFIX,meituan.com
+DOMAIN-SUFFIX,meituan.net
+DOMAIN-SUFFIX,sankuai.com
+DOMAIN-SUFFIX,udache.com
+DOMAIN-SUFFIX,xiaojukeji.com
+
+# Misc
+DOMAIN-SUFFIX,13th.tech
+DOMAIN-SUFFIX,423down.com
+DOMAIN-SUFFIX,51job.com
+DOMAIN-SUFFIX,51jobcdn.com
+DOMAIN-SUFFIX,baicizhan.com
+DOMAIN-SUFFIX,bokecc.com
+DOMAIN-SUFFIX,bosszhipin.com
+DOMAIN-SUFFIX,camera360.com
+DOMAIN-SUFFIX,chaipip.com
+DOMAIN-SUFFIX,chaoxing.com
+DOMAIN-SUFFIX,chinaplay.store
+DOMAIN-SUFFIX,hrtsea.com
+DOMAIN-SUFFIX,jianguoyun.com
+DOMAIN-SUFFIX,kaikeba.com
+DOMAIN-SUFFIX,laomo.me
+DOMAIN-SUFFIX,mpyit.com
+DOMAIN-SUFFIX,msftconnecttest.com
+DOMAIN-SUFFIX,msftncsi.com
+DOMAIN-SUFFIX,mubu.com
+DOMAIN-SUFFIX,pdfwifi.com
+DOMAIN-SUFFIX,qupu123.com
+DOMAIN-SUFFIX,yinxiang.com
+DOMAIN-SUFFIX,zhaopin.com
+DOMAIN-SUFFIX,zhenguanyu.biz
+DOMAIN-SUFFIX,zhenguanyu.com
+DOMAIN-SUFFIX,zhipin.com
+
+# NetEase
+DOMAIN-SUFFIX,126.com
+DOMAIN-SUFFIX,126.net
+DOMAIN-SUFFIX,127.net
+DOMAIN-SUFFIX,163.com
+DOMAIN-SUFFIX,163yun.com
+DOMAIN-SUFFIX,cn163.net
+DOMAIN-SUFFIX,lofter.com
+DOMAIN-SUFFIX,netease.com
+DOMAIN-SUFFIX,ydstatic.com
+DOMAIN-SUFFIX,youdao.com
 
 # News, Reading & Communities
 DOMAIN-SUFFIX,17k.com
@@ -522,46 +439,129 @@ DOMAIN-SUFFIX,zhimg.com
 DOMAIN-SUFFIX,zhongsou.com
 DOMAIN-SUFFIX,zhuihd.com
 
-# Dev & Utilities
-DOMAIN-SUFFIX,51cto.com
-DOMAIN-SUFFIX,algocasts.io
-DOMAIN-SUFFIX,asklink.com
-DOMAIN-SUFFIX,cnblogs.com
-DOMAIN-SUFFIX,csdn.net
-DOMAIN-SUFFIX,element-plus.org
-DOMAIN-SUFFIX,ewqcxz.com
-DOMAIN-SUFFIX,fir.im
-DOMAIN-SUFFIX,ithome.com
-DOMAIN-SUFFIX,landiannews.com
-DOMAIN-SUFFIX,oschina.net
-DOMAIN-SUFFIX,runoob.com
-DOMAIN-SUFFIX,segmentfault.com
-DOMAIN-SUFFIX,sspai.com
+# Oppo, OnePlus & Realme
+DOMAIN-SUFFIX,allawnfs.com
+DOMAIN-SUFFIX,allawno.com
+DOMAIN-SUFFIX,allawntech.com
+DOMAIN-SUFFIX,coloros.com
+DOMAIN-SUFFIX,heytap.com
+DOMAIN-SUFFIX,heytapcs.com
+DOMAIN-SUFFIX,heytapdownload.com
+DOMAIN-SUFFIX,heytapimage.com
+DOMAIN-SUFFIX,heytapmobi.com
+DOMAIN-SUFFIX,oneplus.com
+DOMAIN-SUFFIX,oppo.com
+DOMAIN-SUFFIX,oppoer.me
+DOMAIN-SUFFIX,oppomobile.com
+DOMAIN-SUFFIX,realme.com
 
-# Misc
-DOMAIN-SUFFIX,13th.tech
-DOMAIN-SUFFIX,423down.com
-DOMAIN-SUFFIX,51job.com
-DOMAIN-SUFFIX,51jobcdn.com
-DOMAIN-SUFFIX,baicizhan.com
-DOMAIN-SUFFIX,bokecc.com
-DOMAIN-SUFFIX,bosszhipin.com
-DOMAIN-SUFFIX,camera360.com
-DOMAIN-SUFFIX,chaipip.com
-DOMAIN-SUFFIX,chaoxing.com
-DOMAIN-SUFFIX,chinaplay.store
-DOMAIN-SUFFIX,hrtsea.com
-DOMAIN-SUFFIX,jianguoyun.com
-DOMAIN-SUFFIX,kaikeba.com
-DOMAIN-SUFFIX,laomo.me
-DOMAIN-SUFFIX,mpyit.com
-DOMAIN-SUFFIX,msftconnecttest.com
-DOMAIN-SUFFIX,msftncsi.com
-DOMAIN-SUFFIX,mubu.com
-DOMAIN-SUFFIX,pdfwifi.com
-DOMAIN-SUFFIX,qupu123.com
-DOMAIN-SUFFIX,yinxiang.com
-DOMAIN-SUFFIX,zhaopin.com
-DOMAIN-SUFFIX,zhenguanyu.biz
-DOMAIN-SUFFIX,zhenguanyu.com
-DOMAIN-SUFFIX,zhipin.com
+# Sina, Sohu & Sogou
+DOMAIN-SUFFIX,go2map.com
+DOMAIN-SUFFIX,leju.com
+DOMAIN-SUFFIX,sina.com
+DOMAIN-SUFFIX,sinaimg.com
+DOMAIN-SUFFIX,sogo.com
+DOMAIN-SUFFIX,sogou.com
+DOMAIN-SUFFIX,sogoucdn.com
+DOMAIN-SUFFIX,sohu-inc.com
+DOMAIN-SUFFIX,sohu.com
+DOMAIN-SUFFIX,sohucs.com
+DOMAIN-SUFFIX,sohuno.com
+DOMAIN-SUFFIX,sohurdc.com
+DOMAIN-SUFFIX,weibo.com
+DOMAIN-SUFFIX,weibocdn.com
+DOMAIN-SUFFIX,weico.cc
+
+# Telecom & One-Key Login
+DOMAIN-SUFFIX,10010.com
+DOMAIN-SUFFIX,21cn.com
+DOMAIN-SUFFIX,cmpassport.com
+DOMAIN-SUFFIX,id6.me
+DOMAIN-SUFFIX,migucloud.com
+DOMAIN-SUFFIX,miguvideo.com
+
+# Tencent & WeChat
+DOMAIN-SUFFIX,foxmail.com
+DOMAIN-SUFFIX,gtimg.com
+DOMAIN-SUFFIX,idqqimg.com
+DOMAIN-SUFFIX,igamecj.com
+DOMAIN-SUFFIX,myapp.com
+DOMAIN-SUFFIX,myqcloud.com
+DOMAIN-SUFFIX,qcloud.com
+DOMAIN-SUFFIX,qcloudcdn.com
+DOMAIN-SUFFIX,qq.com
+DOMAIN-SUFFIX,qqmail.com
+DOMAIN-SUFFIX,qqurl.com
+DOMAIN-SUFFIX,smtcdns.com
+DOMAIN-SUFFIX,smtcdns.net
+DOMAIN-SUFFIX,tencent-cloud.net
+DOMAIN-SUFFIX,tencent.com
+DOMAIN-SUFFIX,tencentmind.com
+DOMAIN-SUFFIX,tenpay.com
+DOMAIN-SUFFIX,wechat.com
+DOMAIN-SUFFIX,weixin.com
+DOMAIN-SUFFIX,weiyun.com
+
+# Video, Music & Live Streaming
+DOMAIN-SUFFIX,71.am
+DOMAIN-SUFFIX,71edge.com
+DOMAIN-SUFFIX,cctv.com
+DOMAIN-SUFFIX,cctvpic.com
+DOMAIN-SUFFIX,cibntv.net
+DOMAIN-SUFFIX,douyu.com
+DOMAIN-SUFFIX,douyu.tv
+DOMAIN-SUFFIX,douyuscdn.com
+DOMAIN-SUFFIX,douyutv.com
+DOMAIN-SUFFIX,fantasy.tv
+DOMAIN-SUFFIX,gifshow.com
+DOMAIN-SUFFIX,got001.com
+DOMAIN-SUFFIX,hitv.com
+DOMAIN-SUFFIX,huajiao.com
+DOMAIN-SUFFIX,hunantv.com
+DOMAIN-SUFFIX,huya.com
+DOMAIN-SUFFIX,iqiyi.com
+DOMAIN-SUFFIX,iqiyipic.com
+DOMAIN-SUFFIX,koowo.com
+DOMAIN-SUFFIX,kspkg.com
+DOMAIN-SUFFIX,kuaishou.com
+DOMAIN-SUFFIX,kugou.com
+DOMAIN-SUFFIX,letvimg.com
+DOMAIN-SUFFIX,letvlive.com
+DOMAIN-SUFFIX,letvstore.com
+DOMAIN-SUFFIX,livechina.com
+DOMAIN-SUFFIX,lizhi.fm
+DOMAIN-SUFFIX,lizhi.io
+DOMAIN-SUFFIX,lizhifm.com
+DOMAIN-SUFFIX,luoo.net
+DOMAIN-SUFFIX,mgtv.com
+DOMAIN-SUFFIX,p4pfile.com
+DOMAIN-SUFFIX,polyv.net
+DOMAIN-SUFFIX,pplive.com
+DOMAIN-SUFFIX,ppsimg.com
+DOMAIN-SUFFIX,pptv.com
+DOMAIN-SUFFIX,qiyi.com
+DOMAIN-SUFFIX,qiyipic.com
+DOMAIN-SUFFIX,qy.net
+DOMAIN-SUFFIX,taihe.com
+DOMAIN-SUFFIX,tudou.com
+DOMAIN-SUFFIX,videocc.net
+DOMAIN-SUFFIX,ximalaya.com
+DOMAIN-SUFFIX,xmcdn.com
+DOMAIN-SUFFIX,yinyuetai.com
+DOMAIN-SUFFIX,yximgs.com
+DOMAIN-SUFFIX,yy.com
+DOMAIN-SUFFIX,yystatic.com
+DOMAIN-SUFFIX,zhanqi.tv
+
+# Vivo & Meizu
+DOMAIN-SUFFIX,meizu.com
+DOMAIN-SUFFIX,vivo.com
+
+# Xiaomi
+DOMAIN-SUFFIX,duokan.com
+DOMAIN-SUFFIX,mi-img.com
+DOMAIN-SUFFIX,mi.com
+DOMAIN-SUFFIX,miui.com
+DOMAIN-SUFFIX,xiaomi.com
+DOMAIN-SUFFIX,xiaomi.net
+DOMAIN-SUFFIX,xiaomicp.com
