@@ -8,10 +8,15 @@ DOMAIN-SUFFIX,app-measurement.com
 DOMAIN-SUFFIX,appsflyer.com
 DOMAIN-SUFFIX,appsflyersdk.com
 DOMAIN-SUFFIX,bugly.qq.com
+DOMAIN-SUFFIX,fengkongcloud.com
 DOMAIN-SUFFIX,growingio.com
+DOMAIN-SUFFIX,ibytedapm.com
 DOMAIN-SUFFIX,igexin.com
 DOMAIN-SUFFIX,kochava.com
+DOMAIN-SUFFIX,meitustat.com
 DOMAIN-SUFFIX,mixpanel.com
+DOMAIN-SUFFIX,mmstat.com
+DOMAIN-SUFFIX,mob.com
 DOMAIN-SUFFIX,mparticle.com
 DOMAIN-SUFFIX,omtrdc.net
 DOMAIN-SUFFIX,scorecardresearch.com
@@ -20,6 +25,7 @@ DOMAIN-SUFFIX,singular.net
 DOMAIN-SUFFIX,talkingdata.com
 DOMAIN-SUFFIX,umeng.com
 DOMAIN-SUFFIX,umengcloud.com
+DOMAIN-SUFFIX,xdrig.com
 
 # App Telemetry & Crash Reporting Subdomains
 DOMAIN,data.flurry.com
