@@ -1,24 +1,12 @@
 # Privacy & Telemetry Block
 # RULE-SET,https://blankmagic.github.io/Surge/rule/privacy.list,AdBlock
 
-# Telemetry & Log Keywords
-DOMAIN-KEYWORD,analytics.
-DOMAIN-KEYWORD,app-analytics
-DOMAIN-KEYWORD,app-log.
-DOMAIN-KEYWORD,applog.
-DOMAIN-KEYWORD,fzlm
-DOMAIN-KEYWORD,ios-log.
-DOMAIN-KEYWORD,ioslog.
-DOMAIN-KEYWORD,pc-log.
-DOMAIN-KEYWORD,pclog.
-
 # Attribution & Tracking SDKs
 DOMAIN-SUFFIX,adjust.com
 DOMAIN-SUFFIX,adjust.io
 DOMAIN-SUFFIX,app-measurement.com
 DOMAIN-SUFFIX,appsflyer.com
 DOMAIN-SUFFIX,appsflyersdk.com
-DOMAIN-SUFFIX,branch.io
 DOMAIN-SUFFIX,bugly.qq.com
 DOMAIN-SUFFIX,growingio.com
 DOMAIN-SUFFIX,igexin.com
@@ -35,14 +23,34 @@ DOMAIN-SUFFIX,umengcloud.com
 
 # App Telemetry & Crash Reporting Subdomains
 DOMAIN,data.flurry.com
+DOMAIN,hm.baidu.com
+DOMAIN,log.snssdk.com
 DOMAIN,log.umsns.com
 DOMAIN,logs.amap.com
+DOMAIN,mcs.snssdk.com
 DOMAIN,metrics.icloud.com
 DOMAIN,metrics.mzstatic.com
+DOMAIN,mon.snssdk.com
+DOMAIN,otheve.beacon.qq.com
 DOMAIN,securemetrics.apple.com
 DOMAIN,supportmetrics.apple.com
 DOMAIN-SUFFIX,crashlytics.com
 DOMAIN-SUFFIX,sentry.io
+
+# Web Trackers
+DOMAIN,analytics.tiktok.com
+DOMAIN,bat.bing.com
+DOMAIN,connect.facebook.net
+DOMAIN-SUFFIX,amplitude.com
+DOMAIN-SUFFIX,clarity.ms
+DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,fullstory.com
+DOMAIN-SUFFIX,google-analytics.com
+DOMAIN-SUFFIX,googleadservices.com
+DOMAIN-SUFFIX,googlesyndication.com
+DOMAIN-SUFFIX,googletagmanager.com
+DOMAIN-SUFFIX,hotjar.com
+DOMAIN-SUFFIX,segment.io
 
 # HTTPDNS Domains
 DOMAIN,dns.weixin.qq.com
@@ -61,22 +69,6 @@ DOMAIN,httpdns.push.oppomobi.com
 DOMAIN,httpdns.volcengineapi.com
 DOMAIN-SUFFIX,httpdns.pro
 
-# HTTPDNS & Telemetry IPv4 CIDR
-IP-CIDR,0.0.0.1/32,no-resolve
-IP-CIDR,34.215.155.61/32,no-resolve
-IP-CIDR,35.194.26.233/32,no-resolve
-IP-CIDR,35.239.57.233/32,no-resolve
-IP-CIDR,44.228.85.26/32,no-resolve
-IP-CIDR,45.32.105.134/32,no-resolve
-IP-CIDR,77.162.125.199/32,no-resolve
-IP-CIDR,101.226.212.27/32,no-resolve
-IP-CIDR,101.91.140.124/32,no-resolve
-IP-CIDR,109.123.233.251/32,no-resolve
+# HTTPDNS IPv4 CIDR
 IP-CIDR,119.29.29.98/32,no-resolve
 IP-CIDR,119.29.29.99/32,no-resolve
-IP-CIDR,157.148.47.204/32,no-resolve
-IP-CIDR,180.76.76.112/32,no-resolve
-IP-CIDR,180.76.76.200/32,no-resolve
-IP-CIDR,185.193.38.148/32,no-resolve
-IP-CIDR,203.107.1.0/24,no-resolve
-IP-CIDR,219.143.187.136/32,no-resolve
