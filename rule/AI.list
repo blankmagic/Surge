@@ -60,12 +60,10 @@ DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,makersuite.google.com
 DOMAIN-SUFFIX,notebooklm.google
 DOMAIN-SUFFIX,notebooklm.google.com
-# Google 登录（Gemini / AI Studio 需要；如已有 Google 分流可删除）
 
 # Grok
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,x.ai
-# Grok 用 X 登录时需要取消注释 x.com、twimg.com（如已有社交分流可忽略）
 
 # Misc
 DOMAIN-SUFFIX,arena.ai
