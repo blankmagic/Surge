@@ -1,8 +1,8 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=260&section=header&text=Surge&fontSize=90&animation=fadeIn&fontAlignY=38&desc=Personal%20config%2C%20rulesets%20and%20modules&descAlignY=58&descAlign=62)
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=260&section=header&text=Surge&fontSize=90&animation=fadeIn&fontAlignY=38&desc=Personal%20Surge%20config%20and%20rulesets&descAlignY=58&descAlign=62)
 
 <div align="center" markdown="1">
 
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=2E9CCA&center=true&vCenter=true&width=700&lines=Personal+Surge+config+and+rulesets)
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=34&duration=3000&pause=1000&color=2E9CCA&center=true&vCenter=true&width=700&lines=A+living+Surge+configuration)
 
 </div>
 
