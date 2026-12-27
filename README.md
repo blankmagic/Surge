@@ -2,7 +2,7 @@
 
 <div align="center" markdown="1">
 
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=7A5AF8&center=true&vCenter=true&width=600&lines=Personal+Surge+config+and+rulesets)
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=7A5AF8&center=true&vCenter=true&width=700&lines=Personal+Surge+config+and+rulesets)
 
 </div>
 
