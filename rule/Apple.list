@@ -14,7 +14,6 @@ DOMAIN-SUFFIX,icloud-content.com
 DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,icloud.com.akadns.net
 DOMAIN-SUFFIX,mzstatic.com
-# 核心域名（Apple / iCloud / 静态资源 / CloudKit）
 
 # Apple IPv4 CIDR
 IP-CIDR,139.178.128.0/18,no-resolve
