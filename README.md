@@ -86,21 +86,22 @@ RULE-SET,https://blankmagic.github.io/Surge/rule/AI.list,AI
 
 ---
 
-<div align="center" markdown="1">
-
-<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/80x15.png" /></a>
-
-This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
-
-</div>
-
----
-
 ## ⭐ Star History
 
 <div align="center" markdown="1">
 
 [![Star History](https://api.star-history.com/svg?repos=blankmagic/Surge&type=Date)](https://star-history.com/#blankmagic/Surge&Date)
+
+</div>
+
+
+---
+
+<div align="center" markdown="1">
+
+<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/80x15.png" /></a>
+
+This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
 
 </div>
 
