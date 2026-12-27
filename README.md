@@ -71,7 +71,7 @@ RULE-SET,https://blankmagic.github.io/Surge/rule/AI.list,AI
 
 ## 🙏 特别感谢
 
-<details>
+<details markdown="1">
 <summary>作者名单</summary>
 
 - [DivineEngine](https://github.com/DivineEngine/Profiles/tree/master/Surge)
