@@ -53,23 +53,18 @@ DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,binance.com
 DOMAIN-SUFFIX,coinbase.com
 DOMAIN-SUFFIX,okx.com
-DOMAIN-SUFFIX,paypal.com
 
 # Developer, Cloud & Tools
-DOMAIN-SUFFIX,1password.com
 DOMAIN-SUFFIX,airtable.com
 DOMAIN-SUFFIX,asana.com
 DOMAIN-SUFFIX,bitbucket.org
-DOMAIN-SUFFIX,bitwarden.com
 DOMAIN-SUFFIX,box.com
-DOMAIN-SUFFIX,brave.com
 DOMAIN-SUFFIX,canva.com
 DOMAIN-SUFFIX,deepl.com
 DOMAIN-SUFFIX,docker.com
 DOMAIN-SUFFIX,docker.io
 DOMAIN-SUFFIX,dropbox.com
 DOMAIN-SUFFIX,dropboxusercontent.com
-DOMAIN-SUFFIX,duckduckgo.com
 DOMAIN-SUFFIX,figma.com
 DOMAIN-SUFFIX,fly.io
 DOMAIN-SUFFIX,gcr.io
@@ -82,12 +77,9 @@ DOMAIN-SUFFIX,gitlab.com
 DOMAIN-SUFFIX,grammarly.com
 DOMAIN-SUFFIX,herokuapp.com
 DOMAIN-SUFFIX,k8s.io
-DOMAIN-SUFFIX,lastpass.com
-DOMAIN-SUFFIX,live.com
 DOMAIN-SUFFIX,mediafire.com
 DOMAIN-SUFFIX,mega.co.nz
 DOMAIN-SUFFIX,mega.nz
-DOMAIN-SUFFIX,microsoft.com
 DOMAIN-SUFFIX,netlify.app
 DOMAIN-SUFFIX,netlify.com
 DOMAIN-SUFFIX,ngrok-free.app
@@ -95,10 +87,8 @@ DOMAIN-SUFFIX,ngrok.io
 DOMAIN-SUFFIX,notion.site
 DOMAIN-SUFFIX,notion.so
 DOMAIN-SUFFIX,npmjs.com
-DOMAIN-SUFFIX,outlook.com
 DOMAIN-SUFFIX,pages.dev
-DOMAIN-SUFFIX,proton.me
-DOMAIN-SUFFIX,protonmail.com
+DOMAIN-SUFFIX,patreon.com
 DOMAIN-SUFFIX,pypi.org
 DOMAIN-SUFFIX,quay.io
 DOMAIN-SUFFIX,r2.dev
@@ -107,19 +97,12 @@ DOMAIN-SUFFIX,render.com
 DOMAIN-SUFFIX,slack-edge.com
 DOMAIN-SUFFIX,slack.com
 DOMAIN-SUFFIX,stackoverflow.com
-DOMAIN-SUFFIX,startpage.com
-DOMAIN-SUFFIX,torproject.org
 DOMAIN-SUFFIX,trello.com
 DOMAIN-SUFFIX,trycloudflare.com
-DOMAIN-SUFFIX,tuta.com
 DOMAIN-SUFFIX,vercel.app
 DOMAIN-SUFFIX,vercel.com
+DOMAIN-SUFFIX,wordpress.com
 DOMAIN-SUFFIX,workers.dev
-DOMAIN-SUFFIX,zoom.us
-
-# E-Commerce
-DOMAIN-SUFFIX,amazon.com
-DOMAIN-SUFFIX,ebay.com
 
 # Gaming & Entertainment
 DOMAIN-SUFFIX,curseforge.com
@@ -187,6 +170,7 @@ DOMAIN-SUFFIX,engadget.com
 DOMAIN-SUFFIX,forbes.com
 DOMAIN-SUFFIX,france24.com
 DOMAIN-SUFFIX,ft.com
+DOMAIN-SUFFIX,goodreads.com
 DOMAIN-SUFFIX,ltn.com.tw
 DOMAIN-SUFFIX,mediawiki.org
 DOMAIN-SUFFIX,nhk.or.jp
@@ -243,7 +227,19 @@ DOMAIN-SUFFIX,whatsapp.com
 DOMAIN-SUFFIX,whatsapp.net
 DOMAIN-SUFFIX,whatsapp.tv
 
-# Social, Forums & Communities
+# Privacy & Security
+DOMAIN-SUFFIX,1password.com
+DOMAIN-SUFFIX,bitwarden.com
+DOMAIN-SUFFIX,brave.com
+DOMAIN-SUFFIX,duckduckgo.com
+DOMAIN-SUFFIX,lastpass.com
+DOMAIN-SUFFIX,proton.me
+DOMAIN-SUFFIX,protonmail.com
+DOMAIN-SUFFIX,startpage.com
+DOMAIN-SUFFIX,torproject.org
+DOMAIN-SUFFIX,tuta.com
+
+# Social, Messaging & Communities
 DOMAIN-SUFFIX,500px.com
 DOMAIN-SUFFIX,bahamut.com.tw
 DOMAIN-SUFFIX,booth.pm
@@ -283,6 +279,7 @@ DOMAIN-SUFFIX,redditmedia.com
 DOMAIN-SUFFIX,redditstatic.com
 DOMAIN-SUFFIX,sc-cdn.net
 DOMAIN-SUFFIX,signal.org
+DOMAIN-SUFFIX,skype.com
 DOMAIN-SUFFIX,snapchat.com
 DOMAIN-SUFFIX,staticflickr.com
 DOMAIN-SUFFIX,substack.com
@@ -307,6 +304,7 @@ DOMAIN-SUFFIX,dssott.com
 DOMAIN-SUFFIX,hulu.com
 DOMAIN-SUFFIX,hulustream.com
 DOMAIN-SUFFIX,jtvnw.net
+DOMAIN-SUFFIX,kick.com
 DOMAIN-SUFFIX,max.com
 DOMAIN-SUFFIX,mytvsuper.com
 DOMAIN-SUFFIX,netflix.com
@@ -318,6 +316,7 @@ DOMAIN-SUFFIX,nflxso.net
 DOMAIN-SUFFIX,nflxvideo.net
 DOMAIN-SUFFIX,pandora.com
 DOMAIN-SUFFIX,primevideo.com
+DOMAIN-SUFFIX,rumble.com
 DOMAIN-SUFFIX,scdn.co
 DOMAIN-SUFFIX,sndcdn.com
 DOMAIN-SUFFIX,soundcloud.com
