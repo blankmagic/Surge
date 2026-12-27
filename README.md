@@ -94,4 +94,14 @@ This work is licensed under a <a rel="license" href="http://creativecommons.org/
 
 </div>
 
+---
+
+## ⭐ Star History
+
+<div align="center" markdown="1">
+
+[![Star History](https://api.star-history.com/svg?repos=blankmagic/Surge&type=Date)](https://star-history.com/#blankmagic/Surge&Date)
+
+</div>
+
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer)
