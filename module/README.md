@@ -25,7 +25,6 @@
 | Surge MCP Local | MCP | MCP 服务器（仅本机），供手机客户端连接 | https://blankmagic.github.io/Surge/module/Surge-MCP-Local.sgmodule |
 | Verbose Log | 工具 | 开启详细日志，排查问题用 | https://blankmagic.github.io/Surge/module/Verbose-Log.sgmodule |
 
-| WeChat Unblock | 工具 | 解除微信链接限制，跳过中间确认页 | https://blankmagic.github.io/Surge/module/WeChat-Unblock.sgmodule |
 
 ## 📥 安装方法
 
