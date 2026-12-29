@@ -1,0 +1,12 @@
+#!name=DNS Panel
+#!category=工具
+#!desc=DNS 解析面板：对比阿里 DoH 与 Cloudflare DoH 解析结果，判断是否被污染；启用时在参数中填写要查询的域名。
+#!arguments=domain:www.google.com
+#!arguments-desc=Domain：要查询的域名。
+#!url=https://blankmagic.github.io/Surge/module/DNS-Panel.sgmodule
+
+[Panel]
+DNS Panel = title="DNS 解析",content="点击刷新查询",style=info,script-name=DNS Panel,update-interval=3600
+
+[Script]
+DNS Panel = type=generic,script-path=https://blankmagic.github.io/Surge/scripts/DNS-Panel.js,argument="{{{domain}}}",timeout=15

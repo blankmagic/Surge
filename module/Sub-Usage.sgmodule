@@ -1,0 +1,9 @@
+#!name=Sub Usage
+#!category=工具
+#!desc=订阅流量提醒：每天上午检查订阅剩余流量，低于阈值时弹通知；启用时在参数中填写订阅地址和阈值。
+#!arguments=sub:https://example.com/sub|10
+#!arguments-desc=Sub：订阅地址|阈值GB，如 https://example.com/sub|10。订阅地址仅保存在本机模块参数中。
+#!url=https://blankmagic.github.io/Surge/module/Sub-Usage.sgmodule
+
+[Script]
+Sub Usage = type=cron,cronexp="0 10 * * *",script-path=https://blankmagic.github.io/Surge/scripts/Sub-Usage.js,argument="{{{sub}}}",timeout=20,wake-system=true

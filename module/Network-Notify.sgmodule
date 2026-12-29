@@ -1,0 +1,7 @@
+#!name=Network Notify
+#!category=工具
+#!desc=网络变化通知：连接 Wi-Fi 或切换蜂窝时弹通知，显示本地 IP 与 DNS。
+#!url=https://blankmagic.github.io/Surge/module/Network-Notify.sgmodule
+
+[Script]
+Network Notify = type=event,event-name=network-changed,script-path=https://blankmagic.github.io/Surge/scripts/Network-Notify.js,timeout=10
