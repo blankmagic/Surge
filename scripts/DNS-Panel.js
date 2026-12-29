@@ -29,4 +29,4 @@ function query(url) {
     content: `阿里 DoH: ${fmt(ali)}\nCloudflare: ${fmt(cf)}\n${note}`,
     style: overlap ? 'good' : 'info',
   });
-})();
+})().catch(() => $done({ title: 'DNS 解析', content: '检测失败', style: 'error' }));

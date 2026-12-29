@@ -26,4 +26,4 @@ function check(name, url, parse) {
     }),
   ]);
   $done({ title: `流媒体解锁 · ${policy}`, content: results.join('\n'), style: 'info' });
-})();
+})().catch(() => $done({ title: '流媒体解锁', content: '检测失败', style: 'error' }));
