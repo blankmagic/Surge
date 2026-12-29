@@ -1,8 +1,8 @@
 #!name=GitHub Private
 #!category=GitHub 私有仓库
-#!desc=为 raw/gist 请求添加 GitHub Token，引用私有仓库与 Gist 中的私有文件；启用时在参数中填写用户名和 Token。
+#!desc=为 raw/gist 请求注入 GitHub Token，访问私有仓库与私有 Gist；启用时在参数中填写用户名与 Token。
 #!arguments=username:GITHUB_USERNAME,token:GITHUB_TOKEN
-#!arguments-desc=[参数设置]\nUsername：填入 GitHub 用户名\nToken：填入 GitHub 生成的 Token\n\n[Token 获取方式]\n头像菜单 -> Settings -> Developer settings -> Personal access tokens -> Generate new token -> 勾选 gist 权限后生成
+#!arguments-desc=[参数设置]\nUsername：填入 GitHub 用户名\nToken：填入 GitHub 生成的 Token\n\n[Token 获取方式]\n头像菜单 -> Settings -> Developer settings -> Personal access tokens -> Generate new token -> 勾选 repo 与 gist 权限后生成
 #!url=https://blankmagic.github.io/Surge/module/GitHub-Private.sgmodule
 
 [Header Rewrite]
