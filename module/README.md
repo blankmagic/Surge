@@ -2,7 +2,7 @@
 
 | 模块 | 说明 | 引用地址 |
 | --- | --- | --- |
-| Github Private | 访问 GitHub 私有仓库 | https://blankmagic.github.io/Surge/module/Github-Private.sgmodule |
+| Github Private | 引用 GitHub 私有仓库与 Gist 中的私有文件 | https://blankmagic.github.io/Surge/module/Github-Private.sgmodule |
 | Hide VPN Icon | 隐藏状态栏中的 VPN 图标 | https://blankmagic.github.io/Surge/module/Hide-VPN-Icon.sgmodule |
 | 网络IP信息 | 网络 IP 信息面板 | https://blankmagic.github.io/Surge/module/IPInfo-Panel.sgmodule |
 | Surge MCP Local | MCP 服务器（仅本机） | https://blankmagic.github.io/Surge/module/Surge-MCP-Local.sgmodule |
