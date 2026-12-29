@@ -2,7 +2,7 @@
 #!category=MCP
 #!desc=开启 Surge MCP 端点，仅监听本机 127.0.0.1，供同一台 iPhone 上的 MCP 客户端（如 Minis、MextAI）连接。启用时在参数中填写自己的密钥。
 #!arguments=key:请填写自己的密钥
-#!arguments-desc=key：HTTP API / MCP 共用密钥，请改成自己的随机长密钥，客户端请求头 X-Key 填同一值。
+#!arguments-desc=Key：HTTP API / MCP 共用密钥，请改成自己的随机长密钥，客户端请求头 X-Key 填同一值。
 #!url=https://blankmagic.github.io/Surge/module/Surge-MCP-Local.sgmodule
 
 [General]

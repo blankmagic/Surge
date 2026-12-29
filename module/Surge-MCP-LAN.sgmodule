@@ -2,7 +2,7 @@
 #!category=MCP
 #!desc=开启 Surge MCP 端点，监听局域网 0.0.0.0，供同一局域网的电脑上的 MCP 客户端连接 iPhone 的 Surge。启用时在参数中填写自己的密钥；不用时请关闭本模块。
 #!arguments=key:请填写自己的密钥
-#!arguments-desc=key：HTTP API / MCP 共用密钥，请改成自己的随机长密钥，客户端请求头 X-Key 填同一值。密钥可完整控制 Surge，切勿泄露。
+#!arguments-desc=Key：HTTP API / MCP 共用密钥，请改成自己的随机长密钥，客户端请求头 X-Key 填同一值。密钥可完整控制 Surge，切勿泄露。
 #!url=https://blankmagic.github.io/Surge/module/Surge-MCP-LAN.sgmodule
 
 [General]
