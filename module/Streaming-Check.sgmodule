@@ -1,0 +1,12 @@
+#!name=Streaming Check
+#!category=工具
+#!desc=流媒体解锁面板：检测 Netflix、Disney+、YouTube 当前出口地区；启用时在参数中填写要检测的策略组。
+#!arguments=policy:Proxy
+#!arguments-desc=Policy：要检测的策略组名，如 Proxy、Netflix。
+#!url=https://blankmagic.github.io/Surge/module/Streaming-Check.sgmodule
+
+[Panel]
+Streaming Check = title="流媒体解锁",content="点击刷新检测",style=info,script-name=Streaming Check,update-interval=3600
+
+[Script]
+Streaming Check = type=generic,script-path=https://blankmagic.github.io/Surge/scripts/Streaming-Check.js,argument="{{{policy}}}",timeout=30

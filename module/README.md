@@ -19,10 +19,13 @@
 | 网络IP信息 | 网络 | 网络 IP 信息面板 | https://blankmagic.github.io/Surge/module/IPInfo-Panel.sgmodule |
 | Network Notify | 工具 | 网络变化通知，显示本地 IP 与 DNS | https://blankmagic.github.io/Surge/module/Network-Notify.sgmodule |
 | QUIC Allow | 工具 | 临时放行 QUIC，排查 App 加载失败 | https://blankmagic.github.io/Surge/module/QUIC-Allow.sgmodule |
+| Streaming Check | 工具 | 流媒体解锁面板，检测 Netflix、Disney+、YouTube 出口地区 | https://blankmagic.github.io/Surge/module/Streaming-Check.sgmodule |
 | Sub Usage | 工具 | 订阅流量提醒，剩余不足时弹通知 | https://blankmagic.github.io/Surge/module/Sub-Usage.sgmodule |
 | Surge MCP LAN | MCP | MCP 服务器（局域网），供电脑客户端连接 | https://blankmagic.github.io/Surge/module/Surge-MCP-LAN.sgmodule |
 | Surge MCP Local | MCP | MCP 服务器（仅本机），供手机客户端连接 | https://blankmagic.github.io/Surge/module/Surge-MCP-Local.sgmodule |
 | Verbose Log | 工具 | 开启详细日志，排查问题用 | https://blankmagic.github.io/Surge/module/Verbose-Log.sgmodule |
+
+| WeChat Unblock | 工具 | 解除微信链接限制，跳过中间确认页 | https://blankmagic.github.io/Surge/module/WeChat-Unblock.sgmodule |
 
 ## 📥 安装方法
 
