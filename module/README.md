@@ -5,7 +5,6 @@
 | Github Private | 访问 GitHub 私有仓库 | https://blankmagic.github.io/Surge/module/Github-Private.sgmodule |
 | Hide VPN Icon | 隐藏状态栏中的 VPN 图标 | https://blankmagic.github.io/Surge/module/Hide-VPN-Icon.sgmodule |
 | 网络IP信息 | 网络 IP 信息面板 | https://blankmagic.github.io/Surge/module/IPInfo-Panel.sgmodule |
-| MitM All | 对所有 443 端口主机名执行 MITM 解密 | https://blankmagic.github.io/Surge/module/MITM-All.sgmodule |
 | Surge MCP Local | MCP 服务器（仅本机） | https://blankmagic.github.io/Surge/module/Surge-MCP-Local.sgmodule |
 | Surge MCP LAN | MCP 服务器（局域网） | https://blankmagic.github.io/Surge/module/Surge-MCP-LAN.sgmodule |
 
