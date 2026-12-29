@@ -1,0 +1,7 @@
+#!name=QUIC Allow
+#!category=工具
+#!desc=临时放行 QUIC（UDP 443），用于排查不回退 TCP 导致加载失败的 App；平时请关闭。
+#!url=https://blankmagic.github.io/Surge/module/QUIC-Allow.sgmodule
+
+[General]
+block-quic = always-allow

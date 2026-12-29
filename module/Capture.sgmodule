@@ -1,0 +1,9 @@
+#!name=Capture
+#!category=工具
+#!desc=指定域名 MITM 解密抓包，启用时在参数中填写要抓包的域名（多个用逗号分隔，如 *.example.com）；平时请关闭。
+#!arguments=hostname:*.example.com
+#!arguments-desc=hostname：要解密抓包的域名，多个用逗号分隔。
+#!url=https://blankmagic.github.io/Surge/module/Capture.sgmodule
+
+[MITM]
+hostname = %APPEND% {{{hostname}}}

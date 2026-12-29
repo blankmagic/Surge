@@ -1,0 +1,7 @@
+#!name=Verbose Log
+#!category=工具
+#!desc=开启详细日志（loglevel = verbose），用于排查问题；平时请关闭。
+#!url=https://blankmagic.github.io/Surge/module/Verbose-Log.sgmodule
+
+[General]
+loglevel = verbose
