@@ -10,6 +10,45 @@ DOMAIN-SUFFIX,internal
 DOMAIN-SUFFIX,lan
 DOMAIN-SUFFIX,local
 
+# Router Management Domains
+DOMAIN,instant.arubanetworks.com
+DOMAIN,router.asus.com
+DOMAIN,setmeup.arubanetworks.com
+DOMAIN,www.asusrouter.com
+DOMAIN-SUFFIX,hiwifi.com
+DOMAIN-SUFFIX,miwifi.com
+DOMAIN-SUFFIX,my.router
+DOMAIN-SUFFIX,router.ctc
+DOMAIN-SUFFIX,routerlogin.com
+DOMAIN-SUFFIX,tendawifi.com
+DOMAIN-SUFFIX,tplinkwifi.net
+DOMAIN-SUFFIX,tplogin.cn
+DOMAIN-SUFFIX,wifi.cmcc
+DOMAIN-SUFFIX,zte.home
+
+# Synology DDNS
+DOMAIN-SUFFIX,diskstation.me
+DOMAIN-SUFFIX,dscloud.biz
+DOMAIN-SUFFIX,dscloud.me
+DOMAIN-SUFFIX,dscloud.mobi
+DOMAIN-SUFFIX,dsmynas.com
+DOMAIN-SUFFIX,dsmynas.net
+DOMAIN-SUFFIX,dsmynas.org
+DOMAIN-SUFFIX,familyds.com
+DOMAIN-SUFFIX,familyds.net
+DOMAIN-SUFFIX,familyds.org
+DOMAIN-SUFFIX,i234.me
+DOMAIN-SUFFIX,myds.me
+DOMAIN-SUFFIX,synology.me
+
+# UnBan Allowlist (avoid adblock false positives)
+DOMAIN,fairplay.l.qq.com
+DOMAIN,livew.l.qq.com
+DOMAIN,origin-a.akamaihd.net
+DOMAIN,vd.l.qq.com
+DOMAIN-SUFFIX,ol.epicgames.com
+DOMAIN-SUFFIX,tracking-protection.cdn.mozilla.net
+
 # Local & Private IPv4 CIDR
 IP-CIDR,0.0.0.0/8,no-resolve
 IP-CIDR,10.0.0.0/8,no-resolve
@@ -26,49 +65,3 @@ IP-CIDR6,::1/128,no-resolve
 IP-CIDR6,fc00::/7,no-resolve
 IP-CIDR6,fe80::/10,no-resolve
 IP-CIDR6,ff00::/8,no-resolve
-
-# Router Management Domains
-DOMAIN,instant.arubanetworks.com
-DOMAIN,setmeup.arubanetworks.com
-DOMAIN,router.asus.com
-DOMAIN,www.asusrouter.com
-DOMAIN-SUFFIX,hiwifi.com
-DOMAIN-SUFFIX,miwifi.com
-DOMAIN-SUFFIX,my.router
-DOMAIN-SUFFIX,router.ctc
-DOMAIN-SUFFIX,routerlogin.com
-DOMAIN-SUFFIX,tendawifi.com
-DOMAIN-SUFFIX,tplinkwifi.net
-DOMAIN-SUFFIX,tplogin.cn
-DOMAIN-SUFFIX,wifi.cmcc
-DOMAIN-SUFFIX,zte.home
-
-# UnBan 白名单（不应被广告拦截的域名）
-# Epicgames
-DOMAIN-SUFFIX,ol.epicgames.com
-
-# Mozilla
-DOMAIN-SUFFIX,tracking-protection.cdn.mozilla.net
-
-# Origin
-DOMAIN,origin-a.akamaihd.net
-
-# Tencent
-DOMAIN,fairplay.l.qq.com
-DOMAIN,livew.l.qq.com
-DOMAIN,vd.l.qq.com
-
-# 群晖 DDNS
-DOMAIN-SUFFIX,diskstation.me
-DOMAIN-SUFFIX,dscloud.biz
-DOMAIN-SUFFIX,dscloud.me
-DOMAIN-SUFFIX,dscloud.mobi
-DOMAIN-SUFFIX,dsmynas.com
-DOMAIN-SUFFIX,dsmynas.net
-DOMAIN-SUFFIX,dsmynas.org
-DOMAIN-SUFFIX,familyds.com
-DOMAIN-SUFFIX,familyds.net
-DOMAIN-SUFFIX,familyds.org
-DOMAIN-SUFFIX,i234.me
-DOMAIN-SUFFIX,myds.me
-DOMAIN-SUFFIX,synology.me
