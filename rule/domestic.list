@@ -1,4 +1,4 @@
-# Domestic Direct Domains
+# Domestic
 # RULE-SET,https://blankmagic.github.io/Surge/rule/domestic.list,CN
 
 # 360
@@ -218,7 +218,6 @@ DOMAIN-SUFFIX,jmstatic.com
 DOMAIN-SUFFIX,kaola.com
 DOMAIN-SUFFIX,kuaidi100.com
 DOMAIN-SUFFIX,meilishuo.com
-DOMAIN-SUFFIX,mogu.com
 DOMAIN-SUFFIX,mogucdn.com
 DOMAIN-SUFFIX,mogujie.com
 DOMAIN-SUFFIX,pinduoduo.com
@@ -234,7 +233,6 @@ DOMAIN-SUFFIX,vip.com
 DOMAIN-SUFFIX,vipstatic.com
 DOMAIN-SUFFIX,weidian.com
 DOMAIN-SUFFIX,womai.com
-DOMAIN-SUFFIX,yangkeduo.com
 
 # Gaming & Game Distribution
 DOMAIN,dl.steam.clngaa.com
@@ -242,7 +240,6 @@ DOMAIN,dl.steam.ksyna.com
 DOMAIN,st.dl.bscstorage.net
 DOMAIN,st.dl.eccdnx.com
 DOMAIN,st.dl.pinyuncloud.com
-DOMAIN,steampipe.steamcontent.tnkjmec.com
 DOMAIN,steampowered.com.8686c.com
 DOMAIN,steamstatic.com.8686c.com
 DOMAIN,wmsjsteam.com
@@ -257,8 +254,6 @@ DOMAIN-SUFFIX,cm.steampowered.com
 DOMAIN-SUFFIX,duowan.com
 DOMAIN-SUFFIX,img4399.com
 DOMAIN-SUFFIX,steamchina.com
-DOMAIN-SUFFIX,steamcontent.com
-DOMAIN-SUFFIX,steamusercontent.com
 
 # Home Appliances
 DOMAIN-SUFFIX,gree.com
@@ -463,7 +458,6 @@ DOMAIN-SUFFIX,sinaimg.com
 DOMAIN-SUFFIX,sogo.com
 DOMAIN-SUFFIX,sogou.com
 DOMAIN-SUFFIX,sogoucdn.com
-DOMAIN-SUFFIX,sohu-inc.com
 DOMAIN-SUFFIX,sohu.com
 DOMAIN-SUFFIX,sohucs.com
 DOMAIN-SUFFIX,sohuno.com
@@ -539,7 +533,6 @@ DOMAIN-SUFFIX,polyv.net
 DOMAIN-SUFFIX,pplive.com
 DOMAIN-SUFFIX,ppsimg.com
 DOMAIN-SUFFIX,pptv.com
-DOMAIN-SUFFIX,qiyi.com
 DOMAIN-SUFFIX,qiyipic.com
 DOMAIN-SUFFIX,qy.net
 DOMAIN-SUFFIX,taihe.com
@@ -547,7 +540,6 @@ DOMAIN-SUFFIX,tudou.com
 DOMAIN-SUFFIX,videocc.net
 DOMAIN-SUFFIX,ximalaya.com
 DOMAIN-SUFFIX,xmcdn.com
-DOMAIN-SUFFIX,yinyuetai.com
 DOMAIN-SUFFIX,yximgs.com
 DOMAIN-SUFFIX,yy.com
 DOMAIN-SUFFIX,yystatic.com
